@@ -609,6 +609,33 @@
       "verified_on": "2026-11-22",
       "evidence_level": "abstract",
       "verification_note_zh": "普通公开GET直接核验七位作者顺序、Perspective类型、2026-11-20、DOI与摘要。Web抓取cookie跳转不可访问，未绕过验证。仅读摘要、未通读全文或复现实验；未确认本观点文章配套代码，不猜填。"
+    },
+    {
+      "id": "complex-systems-agent-interfaces",
+      "title": "Computational models of complex systems meet AI agents",
+      "short_name": "Complex Systems Agent Interfaces",
+      "authors": [
+        "Ciro Cattuto",
+        "Alessandro Vespignani"
+      ],
+      "year": 2026,
+      "venue": "npj Complexity",
+      "publication_type": "perspective",
+      "publication_status": "accepted",
+      "publication_date": "2026-11-04",
+      "url": "https://www.nature.com/articles/s44260-026-00102-1",
+      "venue_reference_url": "https://www.nature.com/articles/s44260-026-00102-1",
+      "doi": "10.1038/s44260-026-00102-1",
+      "summary_zh": "讨论如何让复杂系统模拟器向文本型AI agent暴露可操作的控制点与可读取的输出，支撑工具调用和迭代执行的科研流程。这是接口与工作流设计观点，不是新增系统性能或自主科学发现能力的验证；研究目标和解释责任仍需人类界定。",
+      "tags": [
+        "workflows",
+        "simulation",
+        "perspective"
+      ],
+      "metadata_basis": "official-publisher-page",
+      "verified_on": "2026-11-30",
+      "evidence_level": "abstract",
+      "verification_note_zh": "官方页面核验两位作者、Perspective、2026-11-04及DOI，明确为同行评审后提前公开接收稿，尚非最终VoR。仅阅读元数据、版本声明与摘要；未通读全文、验证代码或复现实验，代码未确认。"
     }
   ],
   "incremental_updates": [
@@ -647,6 +674,13 @@
         "lab-autonomy-reward-workflows"
       ],
       "scope_zh": "定向新增正式Perspective，非新系统实证；原2026-09-17基线与旧记录核验日不变。"
+    },
+    {
+      "checked_on": "2026-11-30",
+      "added_ids": [
+        "complex-systems-agent-interfaces"
+      ],
+      "scope_zh": "定向补入复杂系统科研模拟接口Perspective，提前公开接收稿，非原始系统实验；原2026-09-17快照及旧记录不变。"
     }
   ]
 }
