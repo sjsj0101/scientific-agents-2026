@@ -2,12 +2,13 @@
 
 面向科研 agent 的精选文献综述，覆盖文献检索、假设生成、实验执行、复现和研究可信度。
 
-**收录 27 篇 · 基础快照 2026-09-17 · 最近定向增补 2026-11-30 · 中文导读**
+**收录 28 篇 · 基础快照 2026-09-17 · 最近定向增补 2026-12-03 · 中文导读**
 
 | 来源 | 条目数 |
 |---|---:|
 | Nature 主刊 | 6 |
 | Nature Computational Science | 1 |
+| Nature Biotechnology | 1 |
 | npj Complexity（早期接收观点） | 1 |
 | Nature Machine Intelligence | 2 |
 | npj Computational Materials | 1 |
@@ -18,10 +19,10 @@
 | ICML 2026 | 5 |
 | ACL 2026 | 1 |
 | IJCAI 2026 | 1 |
-| **合计** | **27** |
+| **合计** | **28** |
 
 - 本页：完整中文综述、论文链接、能力边界与阅读顺序。
-- [结构化论文索引](data/papers.json)：27 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
+- [结构化论文索引](data/papers.json)：28 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
 - [维护说明](CONTRIBUTING.md)：收录标准、元数据含义及更新方式。
 - [更新记录](CHANGELOG.md)：快照版本与验证范围。
 
@@ -87,6 +88,10 @@
 ### 复杂系统模拟器与Agent接口（2026-11-30定向增补）
 
 [Computational models of complex systems meet AI agents](https://www.nature.com/articles/s44260-026-00102-1)，npj Complexity，2026-11-04提前公开的同行评审接收稿，**Perspective，非最终VoR**。讨论模拟器如何暴露可操作控制点和可读输出，以支持agent迭代执行科研任务；这是接口设计观点，不是新系统性能验证。仅核验官方元数据、版本声明与摘要，未确认配套代码、未通读或复现；原基础快照不变。
+
+### RhoAgent：功能RNA设计（2026-12-03定向增补）
+
+[Programmable functional RNA design with a virtual scientist](https://www.nature.com/articles/s41587-026-03362-3)，Nature Biotechnology，2026-11-19正式发表。RhoAgent结合RDiff生成工具与实验反馈，迭代设计核酶和适配体候选。证据限于论文所测分子体系，不代表通用自主科学发现或无需人类参与。本轮仅读摘要并核对书目、版本和代码声明；[作者代码](https://github.com/ml4bio/RhoAgent)未运行，未通读或复现实验。
 
 ## 计算机会议
 

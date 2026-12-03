@@ -636,6 +636,50 @@
       "verified_on": "2026-11-30",
       "evidence_level": "abstract",
       "verification_note_zh": "官方页面核验两位作者、Perspective、2026-11-04及DOI，明确为同行评审后提前公开接收稿，尚非最终VoR。仅阅读元数据、版本声明与摘要；未通读全文、验证代码或复现实验，代码未确认。"
+    },
+    {
+      "id": "rhoagent-rna-design",
+      "title": "Programmable functional RNA design with a virtual scientist",
+      "short_name": "RhoAgent",
+      "authors": [
+        "Han Huang",
+        "Tianqing Zhang",
+        "Liang Hong",
+        "Ziqian Lin",
+        "Dongchen He",
+        "Jiuming Wang",
+        "Tian-Ying Wu",
+        "Huimin Li",
+        "Da Han",
+        "Le Yu",
+        "Jiyue Jiang",
+        "Yimin Fan",
+        "Yanruisheng Shao",
+        "Irwin King",
+        "Pengan Chen",
+        "Chun Kit Kwok",
+        "James J. Collins",
+        "Yu Li"
+      ],
+      "year": 2026,
+      "venue": "Nature Biotechnology",
+      "publication_type": "journal-research",
+      "publication_status": "published",
+      "publication_date": "2026-11-19",
+      "url": "https://www.nature.com/articles/s41587-026-03362-3",
+      "venue_reference_url": "https://www.nature.com/articles/s41587-026-03362-3",
+      "doi": "10.1038/s41587-026-03362-3",
+      "summary_zh": "RhoAgent结合扩散生成工具RDiff与实验反馈，迭代设计功能RNA，作者在核酶与适配体体系中验证候选。体现生成、测试与修订的科研循环；特定分子体系的结果不能外推为通用自主发现或无需人类参与。",
+      "tags": [
+        "experimental-feedback",
+        "rna-design",
+        "scientific-discovery"
+      ],
+      "metadata_basis": "official-publisher-page",
+      "verified_on": "2026-12-03",
+      "evidence_level": "abstract",
+      "code_url": "https://github.com/ml4bio/RhoAgent",
+      "verification_note_zh": "官方页面核验18位作者、Article、2026-11-19正式版与DOI。内容仅读摘要，另查代码声明；RhoAgent/RDiff链接由论文确认，未运行，未读完整方法或复现实验。"
     }
   ],
   "incremental_updates": [
@@ -681,6 +725,13 @@
         "complex-systems-agent-interfaces"
       ],
       "scope_zh": "定向补入复杂系统科研模拟接口Perspective，提前公开接收稿，非原始系统实验；原2026-09-17快照及旧记录不变。"
+    },
+    {
+      "checked_on": "2026-12-03",
+      "added_ids": [
+        "rhoagent-rna-design"
+      ],
+      "scope_zh": "补接RhoAgent功能RNA设计正式研究，仅摘要级；原2026-09-17基础快照及旧记录不变。"
     }
   ]
 }
