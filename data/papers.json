@@ -680,6 +680,41 @@
       "evidence_level": "abstract",
       "code_url": "https://github.com/ml4bio/RhoAgent",
       "verification_note_zh": "官方页面核验18位作者、Article、2026-11-19正式版与DOI。内容仅读摘要，另查代码声明；RhoAgent/RDiff链接由论文确认，未运行，未读完整方法或复现实验。"
+    },
+    {
+      "id": "mutexagpt-enzyme-design",
+      "title": "MutexaGPT: an intuition-to-design translator for physics-based enzyme engineering",
+      "short_name": "MutexaGPT",
+      "authors": [
+        "Qianzhen Shao",
+        "Yinjie Zhong",
+        "Sebastian Stull",
+        "Xinchun Ran",
+        "Ning Ding",
+        "Kieran Nehil-Puleo",
+        "Ruizhe Yao",
+        "Han Xu",
+        "Zhongyue J. Yang"
+      ],
+      "year": 2026,
+      "venue": "Nature Computational Science",
+      "publication_type": "journal-research",
+      "publication_status": "published",
+      "publication_date": "2026-09-10",
+      "url": "https://www.nature.com/articles/s43588-026-01049-y",
+      "venue_reference_url": "https://www.nature.com/articles/s43588-026-01049-y",
+      "doi": "10.1038/s43588-026-01049-y",
+      "summary_zh": "把研究者用自然语言表达的酶工程直觉转为物理建模、分子模拟和变体设计。多个LLM agent补充所需信息并组织执行流程，作者在两类酶工程任务中展示用途；人类仍提供目标与直觉，不代表通用自主发现。",
+      "tags": [
+        "enzyme-engineering",
+        "molecular-simulation",
+        "human-agent-collaboration"
+      ],
+      "metadata_basis": "official-publisher-page",
+      "verified_on": "2026-12-04",
+      "evidence_level": "abstract",
+      "code_url": "https://github.com/ChemBioHTP/EnzyHTP-GPT/",
+      "verification_note_zh": "官方页面核验九位作者、Resource类型、2026-09-10发表及DOI；Resource在现有schema中归journal-research。内容只读摘要，另核对代码声明；代码未运行，未审计完整方法或复现实验。"
     }
   ],
   "incremental_updates": [
@@ -732,6 +767,13 @@
         "rhoagent-rna-design"
       ],
       "scope_zh": "补接RhoAgent功能RNA设计正式研究，仅摘要级；原2026-09-17基础快照及旧记录不变。"
+    },
+    {
+      "checked_on": "2026-12-04",
+      "added_ids": [
+        "mutexagpt-enzyme-design"
+      ],
+      "scope_zh": "定向补入MutexaGPT酶工程Resource，摘要级；原2026-09-17基础快照和旧记录保持。"
     }
   ]
 }

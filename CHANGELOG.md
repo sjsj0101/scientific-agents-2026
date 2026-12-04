@@ -1,5 +1,11 @@
 # 更新记录
 
+## 2026-12-04
+
+- 新增MutexaGPT酶工程Resource 1篇，共29篇；Nature Computational Science共2篇，基础快照保持。
+- 核验官方书目、摘要与代码声明，保留人类目标设定和设计直觉的作用；代码未执行、未复现。
+- EDITH三项定向查询成功、零命中；新增来自网络，不声称全覆盖。
+
 ## 2026-12-03
 
 - 新增RhoAgent正式研究1篇，共28篇；Nature Biotechnology单列，原基础快照保持。

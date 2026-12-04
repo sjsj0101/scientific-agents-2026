@@ -2,12 +2,12 @@
 
 面向科研 agent 的精选文献综述，覆盖文献检索、假设生成、实验执行、复现和研究可信度。
 
-**收录 28 篇 · 基础快照 2026-09-17 · 最近定向增补 2026-12-03 · 中文导读**
+**收录 29 篇 · 基础快照 2026-09-17 · 最近定向增补 2026-12-04 · 中文导读**
 
 | 来源 | 条目数 |
 |---|---:|
 | Nature 主刊 | 6 |
-| Nature Computational Science | 1 |
+| Nature Computational Science | 2 |
 | Nature Biotechnology | 1 |
 | npj Complexity（早期接收观点） | 1 |
 | Nature Machine Intelligence | 2 |
@@ -19,10 +19,10 @@
 | ICML 2026 | 5 |
 | ACL 2026 | 1 |
 | IJCAI 2026 | 1 |
-| **合计** | **28** |
+| **合计** | **29** |
 
 - 本页：完整中文综述、论文链接、能力边界与阅读顺序。
-- [结构化论文索引](data/papers.json)：28 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
+- [结构化论文索引](data/papers.json)：29 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
 - [维护说明](CONTRIBUTING.md)：收录标准、元数据含义及更新方式。
 - [更新记录](CHANGELOG.md)：快照版本与验证范围。
 
@@ -92,6 +92,10 @@
 ### RhoAgent：功能RNA设计（2026-12-03定向增补）
 
 [Programmable functional RNA design with a virtual scientist](https://www.nature.com/articles/s41587-026-03362-3)，Nature Biotechnology，2026-11-19正式发表。RhoAgent结合RDiff生成工具与实验反馈，迭代设计核酶和适配体候选。证据限于论文所测分子体系，不代表通用自主科学发现或无需人类参与。本轮仅读摘要并核对书目、版本和代码声明；[作者代码](https://github.com/ml4bio/RhoAgent)未运行，未通读或复现实验。
+
+### MutexaGPT：从酶工程直觉到模拟设计（2026-12-04定向增补）
+
+[MutexaGPT: an intuition-to-design translator for physics-based enzyme engineering](https://www.nature.com/articles/s43588-026-01049-y)，Nature Computational Science，2026-09-10，**Resource**。多个LLM agent将人的设计直觉转为物理建模、分子模拟和变体建议，并在两类酶工程任务中展示用途。人类仍提供目标和直觉，不能视为通用无人科研。本轮仅读摘要并核对作者、日期和代码声明；[作者代码](https://github.com/ChemBioHTP/EnzyHTP-GPT/)未执行，未通读方法或复现实验。
 
 ## 计算机会议
 
