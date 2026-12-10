@@ -2,7 +2,7 @@
 
 面向科研 agent 的精选文献综述，覆盖文献检索、假设生成、实验执行、复现和研究可信度。
 
-**收录 29 篇 · 基础快照 2026-09-17 · 最近定向增补 2026-12-04 · 中文导读**
+**收录 30 篇 · 基础快照 2026-09-17 · 最近定向增补 2026-12-10 · 中文导读**
 
 | 来源 | 条目数 |
 |---|---:|
@@ -19,10 +19,11 @@
 | ICML 2026 | 5 |
 | ACL 2026 | 1 |
 | IJCAI 2026 | 1 |
-| **合计** | **29** |
+| Nature Methods（Ai bytes导读） | 1 |
+| **合计** | **30** |
 
 - 本页：完整中文综述、论文链接、能力边界与阅读顺序。
-- [结构化论文索引](data/papers.json)：29 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
+- [结构化论文索引](data/papers.json)：30 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
 - [维护说明](CONTRIBUTING.md)：收录标准、元数据含义及更新方式。
 - [更新记录](CHANGELOG.md)：快照版本与验证范围。
 
@@ -96,6 +97,10 @@
 ### MutexaGPT：从酶工程直觉到模拟设计（2026-12-04定向增补）
 
 [MutexaGPT: an intuition-to-design translator for physics-based enzyme engineering](https://www.nature.com/articles/s43588-026-01049-y)，Nature Computational Science，2026-09-10，**Resource**。多个LLM agent将人的设计直觉转为物理建模、分子模拟和变体建议，并在两类酶工程任务中展示用途。人类仍提供目标和直觉，不能视为通用无人科研。本轮仅读摘要并核对作者、日期和代码声明；[作者代码](https://github.com/ChemBioHTP/EnzyHTP-GPT/)未执行，未通读方法或复现实验。
+
+### 生物学Agent导读（2026-12-10定向增补）
+
+[AI agents for biology](https://www.nature.com/articles/s41592-026-03418-x)，Nature Methods，2026-12-07最终版，**This Month / Ai bytes栏目导读**。介绍LLM与科研工具如何连接生物学分析、文献阅读和研究探索，以Biomni、CellVoyager说明流程；不是新系统或新增实验验证。本轮仅可读官方导语、图注和书目信息，正文需订阅，未通读或复现。
 
 ## 计算机会议
 

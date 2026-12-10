@@ -1,5 +1,11 @@
 # 更新记录
 
+## 2026-12-10
+
+- 新增Nature Methods生物学Agent栏目导读1篇，共30篇；明确This Month / Ai bytes，不作为新系统研究。
+- 仅核验官方元数据、公开导语与图注；未获取订阅正文、未复现。
+- EDITH三项实际查询成功、零命中；新增来自网络，原基础快照与旧记录保留。
+
 ## 2026-12-04
 
 - 新增MutexaGPT酶工程Resource 1篇，共29篇；Nature Computational Science共2篇，基础快照保持。

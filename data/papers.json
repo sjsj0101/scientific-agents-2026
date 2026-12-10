@@ -715,6 +715,33 @@
       "evidence_level": "abstract",
       "code_url": "https://github.com/ChemBioHTP/EnzyHTP-GPT/",
       "verification_note_zh": "官方页面核验九位作者、Resource类型、2026-09-10发表及DOI；Resource在现有schema中归journal-research。内容只读摘要，另核对代码声明；代码未运行，未审计完整方法或复现实验。"
+    },
+    {
+      "id": "ai-agents-biology-guide",
+      "title": "AI agents for biology",
+      "short_name": "AI agents for biology",
+      "authors": [
+        "Samuel Alber",
+        "James Zou"
+      ],
+      "year": 2026,
+      "venue": "Nature Methods",
+      "publication_type": "perspective",
+      "publication_status": "published",
+      "publication_date": "2026-12-07",
+      "url": "https://www.nature.com/articles/s41592-026-03418-x",
+      "venue_reference_url": "https://www.nature.com/articles/s41592-026-03418-x",
+      "doi": "10.1038/s41592-026-03418-x",
+      "summary_zh": "以简短导读说明LLM如何通过工具调用支持生物学分析、文献阅读与研究探索，并以Biomni和CellVoyager说明工作流程。官方栏目为This Month / Ai bytes，在本目录归观点导读；不是新系统或新增实验验证。",
+      "tags": [
+        "biology",
+        "tool-use",
+        "research-guide"
+      ],
+      "metadata_basis": "official-publisher-page",
+      "verified_on": "2026-12-10",
+      "evidence_level": "abstract",
+      "verification_note_zh": "官方页面确认两位作者、This Month / Ai bytes栏目、2026-12-07最终版与DOI。只读可公开预览的导语及图注，正文需订阅；未将文中示例当作新实验、未通读或复现。"
     }
   ],
   "incremental_updates": [
@@ -774,6 +801,13 @@
         "mutexagpt-enzyme-design"
       ],
       "scope_zh": "定向补入MutexaGPT酶工程Resource，摘要级；原2026-09-17基础快照和旧记录保持。"
+    },
+    {
+      "checked_on": "2026-12-10",
+      "added_ids": [
+        "ai-agents-biology-guide"
+      ],
+      "scope_zh": "新增生物学Agent栏目导读，明确This Month / Ai bytes类型与订阅预览证据边界；原基础快照不变。"
     }
   ]
 }
