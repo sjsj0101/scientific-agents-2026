@@ -442,9 +442,9 @@
       "year": 2026,
       "venue": "Nature Communications",
       "publication_type": "journal-research",
-      "publication_status": "accepted",
+      "publication_status": "published",
       "publication_date": "2026-11-04",
-      "venue_note": "出版社提前公开的已同行评审接收稿，尚非最终Version of Record；正式卷期和文章编号未猜填。",
+      "venue_note": "正式Version of Record于2026-12-11发布；Nature Communications 17, article 12368。保留2026-11-04首次公开日期。",
       "url": "https://www.nature.com/articles/s41467-026-78887-x",
       "venue_reference_url": "https://www.nature.com/articles/s41467-026-78887-x",
       "doi": "10.1038/s41467-026-78887-x",
@@ -455,9 +455,14 @@
         "evaluation"
       ],
       "metadata_basis": "official-publisher-page",
-      "verified_on": "2026-11-11",
+      "verified_on": "2026-12-13",
       "evidence_level": "abstract",
-      "verification_note_zh": "直接核验官方文章页的七位作者、DOI、2026-10-07接收及2026-11-04提前公开日期；页面明确该版本仍会编辑并替换为最终VoR。短评仅据摘要，不声称已读全文；未确认可关联的公开代码URL。"
+      "verification_note_zh": "官方文章页确认七位作者、17卷文章12368及2026-12-11的Version of record；2026-11-04仍为首次公开日期。原摘要层级短评保持，本轮只复核书目、版本记录和摘要，未通读或复现。",
+      "publication_dates": {
+        "first_online": "2026-11-04",
+        "version_of_record": "2026-12-11",
+        "issue_year": 2026
+      }
     },
     {
       "id": "instrument-learning-agents",
@@ -808,6 +813,14 @@
         "ai-agents-biology-guide"
       ],
       "scope_zh": "新增生物学Agent栏目导读，明确This Month / Ai bytes类型与订阅预览证据边界；原基础快照不变。"
+    },
+    {
+      "checked_on": "2026-12-13",
+      "added_ids": [],
+      "corrected_ids": [
+        "aide-scientific-data"
+      ],
+      "scope_zh": "AIDE从早期接收稿更正为正式版本，记录2026-12-11 VoR与文章编号；总数和基础快照保持。"
     }
   ]
 }

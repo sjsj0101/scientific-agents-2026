@@ -2,7 +2,7 @@
 
 面向科研 agent 的精选文献综述，覆盖文献检索、假设生成、实验执行、复现和研究可信度。
 
-**收录 30 篇 · 基础快照 2026-09-17 · 最近定向增补 2026-12-10 · 中文导读**
+**收录 30 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-13 · 中文导读**
 
 | 来源 | 条目数 |
 |---|---:|
@@ -12,7 +12,7 @@
 | npj Complexity（早期接收观点） | 1 |
 | Nature Machine Intelligence | 2 |
 | npj Computational Materials | 1 |
-| Nature Communications（早期接收稿） | 1 |
+| Nature Communications | 1 |
 | Nature Reviews Methods Primers（Primer） | 1 |
 | Science 观点文章 | 1 |
 | ICLR 2026 | 6 |
@@ -72,7 +72,7 @@
 
 ### 科研数据准备：AIDE（2026-11-11 定向增补）
 
-[Agentic intelligent data engine for scientific large language models](https://www.nature.com/articles/s41467-026-78887-x)，Nature Communications，2026-11-04提前公开的**已同行评审接收稿，尚非最终VoR**。多agent把数据收集、筛选和组织串成训练数据准备流程，在生物医学与化学任务中与人工整理数据作比较。它支持科研数据准备，不等于完整自主发现能力；本轮核验官方元数据与摘要，未通读全文或复现实验，未确认公开代码链接。
+[Agentic intelligent data engine for scientific large language models](https://www.nature.com/articles/s41467-026-78887-x)，Nature Communications 17, 12368。首次公开日期2026-11-04，**正式Version of Record于2026-12-11发布**（2026-12-13核验）。多agent把数据收集、筛选和组织串成训练数据准备流程，在生物医学与化学任务中与人工整理数据作比较。它支持科研数据准备，不等于完整自主发现能力；短评仍限于摘要，本轮复核版本与书目，未通读全文或复现实验。
 
 ### 方法 Primer（2026-11-10 定向增补）
 
