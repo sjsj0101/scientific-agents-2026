@@ -747,6 +747,58 @@
       "verified_on": "2026-12-10",
       "evidence_level": "abstract",
       "verification_note_zh": "官方页面确认两位作者、This Month / Ai bytes栏目、2026-12-07最终版与DOI。只读可公开预览的导语及图注，正文需订阅；未将文中示例当作新实验、未通读或复现。"
+    },
+    {
+      "id": "heuresis",
+      "title": "Heuresis: Search Strategies for Autonomous AI Research Agents Across Quality, Diversity and Novelty",
+      "short_name": "Heuresis",
+      "authors": [
+        "Antonis Antoniades",
+        "Deepak Nathani",
+        "Ritam Saha",
+        "Alfonso Amayuelas",
+        "Ivan Bercovich",
+        "Zhaotian Weng",
+        "Vignesh Baskaran",
+        "Kunal Bhatia",
+        "Xin Eric Wang",
+        "William Yang Wang"
+      ],
+      "year": 2026,
+      "venue": "NeurIPS",
+      "publication_type": "conference-paper",
+      "publication_status": "accepted",
+      "publication_date": null,
+      "url": "https://openreview.net/forum?id=8JKGunjhLy",
+      "venue_reference_url": "https://neurips.cc/virtual/2026/poster/155111",
+      "arxiv_id": "2606.25198",
+      "openreview_id": "8JKGunjhLy",
+      "track": "main",
+      "presentation": "poster",
+      "summary_zh": "将科研流程拆成可组合操作，比较六种搜索策略在语言模型预训练、强化学习和模型遗忘中的质量、多样性与新颖性。作者报告策略优势随任务变化，搜索产生多样想法并不保证兼具高质量和新颖性；新颖性由自动检索评价，受任务、预算和提示配置限制。",
+      "tags": [
+        "research-search",
+        "evaluation",
+        "novelty",
+        "autonomous-research"
+      ],
+      "metadata_basis": "official-conference-roster-and-page; arxiv-selected-full-text",
+      "verified_on": "2026-12-16",
+      "evidence_level": "selected-full-text",
+      "code_url": "https://github.com/a-antoniades/Heuresis",
+      "verification_note_zh": "NeurIPS官方名单与海报页确认主会Accept (poster)、题名和十位作者；未核验最终proceedings，正式发表日留空。内容读取arXiv当前版本第4节评价、第5节分析和6.2限制，并与会议摘要对照；不声称逐字等同录用稿，未通读、运行代码或复现实验。",
+      "sources": [
+        {
+          "url": "https://neurips.cc/virtual/2026/poster/155111",
+          "role": "publication",
+          "note_zh": "官方海报页与主会名单交叉核对。"
+        },
+        {
+          "url": "https://arxiv.org/html/2606.25198",
+          "role": "content",
+          "note_zh": "读取评价、分析及限制选段；自动新颖性评分不是独立专家验证。"
+        }
+      ]
     }
   ],
   "incremental_updates": [
@@ -821,6 +873,13 @@
         "aide-scientific-data"
       ],
       "scope_zh": "AIDE从早期接收稿更正为正式版本，记录2026-12-11 VoR与文章编号；总数和基础快照保持。"
+    },
+    {
+      "checked_on": "2026-12-16",
+      "added_ids": [
+        "heuresis"
+      ],
+      "scope_zh": "按官方主会名单新增Heuresis；保留基础快照，正文只读评价和限制选段。"
     }
   ]
 }

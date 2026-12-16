@@ -2,7 +2,7 @@
 
 面向科研 agent 的精选文献综述，覆盖文献检索、假设生成、实验执行、复现和研究可信度。
 
-**收录 30 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-13 · 中文导读**
+**收录 31 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-16 · 中文导读**
 
 | 来源 | 条目数 |
 |---|---:|
@@ -20,10 +20,11 @@
 | ACL 2026 | 1 |
 | IJCAI 2026 | 1 |
 | Nature Methods（Ai bytes导读） | 1 |
-| **合计** | **30** |
+| NeurIPS 2026 | 1 |
+| **合计** | **31** |
 
 - 本页：完整中文综述、论文链接、能力边界与阅读顺序。
-- [结构化论文索引](data/papers.json)：30 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
+- [结构化论文索引](data/papers.json)：31 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
 - [维护说明](CONTRIBUTING.md)：收录标准、元数据含义及更新方式。
 - [更新记录](CHANGELOG.md)：快照版本与验证范围。
 
@@ -38,7 +39,7 @@
 需要先明确两个范围：
 
 - **Nature 主刊、Nature 子刊和 Science 观点文章分开列。**
-- **本快照未将 NeurIPS 2026 投稿纳入已录用成果。**后续补充时需按具体 track 的官方录用信息核对。
+- **基础快照未纳入 NeurIPS 2026 投稿；2026-12-16增补已由官方名单确认的主会论文Heuresis。**其他投稿仍须逐篇核对录用与track。
 
 ## Nature 主刊
 
@@ -104,7 +105,7 @@
 
 ## 计算机会议
 
-重点成果集中在 **ICLR、ICML，以及 ACL、IJCAI**。下列会议归属依据官方目录或论文元数据核对；部分链接指向作者公开稿或项目仓库。[ICLR 官方目录](https://iclr.cc/virtual/2026/papers.html)、[ICML 官方目录](https://icml.cc/Downloads/2026)、[IJCAI 正式论文集](https://www.ijcai.org/proceedings/2026/)
+重点成果集中在 **ICLR、ICML、NeurIPS，以及 ACL、IJCAI**。下列会议归属依据官方目录或论文元数据核对；部分链接指向作者公开稿或项目仓库。[ICLR 官方目录](https://iclr.cc/virtual/2026/papers.html)、[ICML 官方目录](https://icml.cc/Downloads/2026)、[IJCAI 正式论文集](https://www.ijcai.org/proceedings/2026/)
 
 | 论文 | 会议 | 核心贡献与阅读价值 |
 |---|---|---|
@@ -121,6 +122,10 @@
 | **[CauSciBench](https://github.com/causalNLP/CauSciBench)** | ICML 2026 | 评估从问题理解、变量选择、因果方法选择，到代码执行和统计解释的完整流程。对**社会科学、经济学及实证研究 agent**尤其相关。 |
 | **[BadScientist: Can a Research Agent Write Convincing but Unsound Papers that Fool LLM Reviewers?](https://aclanthology.org/2026.acl-long.1134/)** | ACL 2026 主会 | 在受测自动评审设置中，虚构论文可获得很高的接受评分。揭示**自动评审分数不能代替实验真实性和证据核查**；这里的“接受”不是真实会议录用。 |
 | **[ResearchEnvBench](https://arxiv.org/abs/2603.06739)** | IJCAI 2026 | 专门测试 agent 能否为研究代码搭建可运行环境，暴露依赖解析和版本耦合问题。补上科研复现中常被忽略的**环境准备能力**。 |
+
+### Heuresis：科研搜索的质量与新颖性（2026-12-16定向增补）
+
+[Heuresis: Search Strategies for Autonomous AI Research Agents Across Quality, Diversity and Novelty](https://openreview.net/forum?id=8JKGunjhLy)，[NeurIPS 2026主会Poster](https://neurips.cc/virtual/2026/poster/155111)。比较六种搜索策略在三类机器学习研究任务中的质量、多样性与新颖性；作者报告各策略优势随任务变化，多样想法不保证同时新颖且高质量。新颖性依赖自动检索评价，算力预算与未调优配置限制结论范围。本轮读取[作者公开稿](https://arxiv.org/html/2606.25198)的评价、分析及限制选段；最终proceedings未核验，正式发表日留空，[作者代码](https://github.com/a-antoniades/Heuresis)未运行，未复现。
 
 ## 研究趋势与阅读顺序
 
