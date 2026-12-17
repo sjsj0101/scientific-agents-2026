@@ -799,6 +799,132 @@
           "note_zh": "读取评价、分析及限制选段；自动新颖性评分不是独立专家验证。"
         }
       ]
+    },
+    {
+      "id": "openscientist",
+      "title": "An open agentic AI co-scientist for clinical and biomedical discovery",
+      "short_name": "OpenScientist",
+      "authors": [
+        "Kaleigh F. Roberts",
+        "Zachary B. Abrams",
+        "Luca Cappelletti",
+        "Mahdi Moqri",
+        "Nicholas Heugel",
+        "J. Harry Caufield",
+        "Mathieu Bourdenx",
+        "Yan Li",
+        "Jineta Banerjee",
+        "Luca Foschini",
+        "Diego Galeano",
+        "Nomi L. Harris",
+        "Melody Li",
+        "Kejun Ying",
+        "Justin A. Melendez",
+        "Nicolas R. Barthélemy",
+        "James G. Bollinger",
+        "Yingxin He",
+        "Vitaliy Ovod",
+        "Tammie L. S. Benzinger",
+        "Shaney Flores",
+        "Brian A. Gordon",
+        "Taylor J. Pedersen",
+        "Jinsheng Yu",
+        "Brendan P. Lucey",
+        "Erik S. Musiek",
+        "Sarah A. Naylor",
+        "Adegoke A. Ojewole",
+        "Mukta Phatak",
+        "Donald L. Elbert",
+        "Sarah Biber",
+        "Eric C. Landsness",
+        "Christopher J. Mungall",
+        "Randall J. Bateman",
+        "Justin T. Reese"
+      ],
+      "year": 2026,
+      "venue": "Nature Medicine",
+      "publication_type": "journal-research",
+      "publication_status": "published",
+      "publication_date": "2026-11-16",
+      "publication_dates": {
+        "first_public": "2026-11-16",
+        "version_of_record": "2026-12-15"
+      },
+      "doi": "10.1038/s41591-026-04808-6",
+      "url": "https://www.nature.com/articles/s41591-026-04808-6",
+      "venue_reference_url": "https://www.nature.com/articles/s41591-026-04808-6",
+      "summary_zh": "围绕研究者设定的问题连接文献、假设和数据分析，支持可审计、自托管的生物医学科研工作流。作者展示临床数据案例及独立验证；讨论同时记录多重检验、领域解释和报告溯源问题，仍需要专家监督，不能推断已改善患者结局。",
+      "tags": [
+        "biomedical",
+        "data-analysis",
+        "human-in-the-loop",
+        "research-reliability"
+      ],
+      "metadata_basis": "official-publisher-page",
+      "verified_on": "2026-12-17",
+      "evidence_level": "selected-full-text",
+      "code_url": "https://github.com/openscientist-io/openscientist",
+      "verification_note_zh": "官方页面确认35位作者、Article、2026-11-16首次公开及2026-12-15最终版。读取摘要、Discussion与数据/代码声明；部分临床数据受数据使用协议限制。代码未运行，未通读方法或复现实验。"
+    },
+    {
+      "id": "biomni",
+      "title": "Autonomous biomedical research with an artificial intelligence agent",
+      "short_name": "Biomni",
+      "authors": [
+        "Kexin Huang",
+        "Serena Zhang",
+        "Hanchen Wang",
+        "Yuanhao Qu",
+        "Yingzhou Lu",
+        "Ryan Li",
+        "Yusuf Roohani",
+        "Lin Qiu",
+        "Shiyi Cao",
+        "Gavin Li",
+        "Junze Zhang",
+        "Di Yin",
+        "Rick Wierenga",
+        "Deniz Kavi",
+        "Sherry Liu",
+        "Tianwei She",
+        "Shruti Marwaha",
+        "Jennefer N. Carter",
+        "Xin Zhou",
+        "Matthew T. Wheeler",
+        "Jonathan A. Bernstein",
+        "Mengdi Wang",
+        "Peng He",
+        "Jingtian Zhou",
+        "Michael P. Snyder",
+        "Le Cong",
+        "Aviv Regev",
+        "Jure Leskovec"
+      ],
+      "year": 2026,
+      "venue": "Science",
+      "publication_type": "journal-research",
+      "publication_status": "published",
+      "publication_date": "2026-07-09",
+      "publication_dates": {
+        "published_online": "2026-07-09",
+        "published_print": "2026-08-20",
+        "supplement_correction": "2026-08-21"
+      },
+      "doi": "10.1126/science.adz4351",
+      "url": "https://www.science.org/doi/10.1126/science.adz4351",
+      "venue_reference_url": "https://www.science.org/doi/10.1126/science.adz4351",
+      "summary_zh": "通过工具检索、分层规划与代码执行组织多类生物医学任务，连接数据分析和实验方案。作者在基准与实验案例中展示用途；人类仍设定研究议程并执行或监督实验，结果不能外推为无需专家的通用自主发现。",
+      "tags": [
+        "biomedical",
+        "tool-use",
+        "code-execution",
+        "experimental-workflows"
+      ],
+      "metadata_basis": "official-publisher-page-and-Crossref",
+      "verified_on": "2026-12-17",
+      "evidence_level": "abstract",
+      "code_url": "https://github.com/snap-stanford/biomni",
+      "verification_note_zh": "Science官方可读页面确认Research Article、28位作者、2026-07-09在线版本及393(6813)卷期；2026-08-20为印刷日期，Crossref交叉核对。仅读结构化摘要、书目、数据/代码声明及更正：2026-08-21补回附件遗漏的蛋白设计Section O。正文需订阅，直连403，未核读补回附件或复现。"
     }
   ],
   "incremental_updates": [
@@ -880,6 +1006,14 @@
         "heuresis"
       ],
       "scope_zh": "按官方主会名单新增Heuresis；保留基础快照，正文只读评价和限制选段。"
+    },
+    {
+      "checked_on": "2026-12-17",
+      "added_ids": [
+        "openscientist",
+        "biomni"
+      ],
+      "scope_zh": "新增Nature Medicine OpenScientist与Science Biomni正式研究，记录版本、印刷日期及附件更正；原基础快照保持。"
     }
   ]
 }

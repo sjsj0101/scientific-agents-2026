@@ -2,7 +2,7 @@
 
 面向科研 agent 的精选文献综述，覆盖文献检索、假设生成、实验执行、复现和研究可信度。
 
-**收录 31 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-16 · 中文导读**
+**收录 33 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-17 · 中文导读**
 
 | 来源 | 条目数 |
 |---|---:|
@@ -21,10 +21,12 @@
 | IJCAI 2026 | 1 |
 | Nature Methods（Ai bytes导读） | 1 |
 | NeurIPS 2026 | 1 |
-| **合计** | **31** |
+| Nature Medicine | 1 |
+| Science 主刊研究 | 1 |
+| **合计** | **33** |
 
 - 本页：完整中文综述、论文链接、能力边界与阅读顺序。
-- [结构化论文索引](data/papers.json)：31 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
+- [结构化论文索引](data/papers.json)：33 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
 - [维护说明](CONTRIBUTING.md)：收录标准、元数据含义及更新方式。
 - [更新记录](CHANGELOG.md)：快照版本与验证范围。
 
@@ -59,9 +61,17 @@
 
 [An AI-native experimental laboratory for autonomous biomolecular operations](https://www.nature.com/articles/s41586-026-11228-6)，Nature，2026-11-04。通过模型、实验和仪器的共同设计，把多用户请求、实验调度与核酸操作接成可执行工作流。作者在核酸合成、测序等受测任务中展示跨仪器执行；人员仍负责硬件维护和耗材补给，不能视为任意生物实验的无人自主发现。 本轮仅读摘要及数据/代码声明，[官方声明的代码](https://github.com/IPADS-X/AutoDNA)已确认、未执行；不刷新基础快照或旧条目核验状态。
 
-## Science 观点文章
+<a id="science-观点文章"></a>
 
-原检索收录的相关文章是 **James Evans 等人的 [Agentic AI and the next intelligence explosion](https://doi.org/10.1126/science.aeg1895)**，发表于 **3 月 19 日**。它是一篇观点性文章，讨论智能如何从多个 agent 与人类之间的分工、争辩和制度化协作中产生，适合作为科研组织形态的背景阅读。**本轮尚未核实到可以与上述五篇并列的、2026 年 Science 主刊科研 agent 系统原始研究**；这不代表确定不存在。
+## Science 主刊
+
+### 观点文章
+
+原检索收录的相关文章是 **James Evans 等人的 [Agentic AI and the next intelligence explosion](https://doi.org/10.1126/science.aeg1895)**，发表于 **3 月 19 日**。它是一篇观点性文章，讨论智能如何从多个 agent 与人类之间的分工、争辩和制度化协作中产生，适合作为科研组织形态的背景阅读。本轮另补入已核实的Science主刊原始研究Biomni，见下。
+
+### Biomni：生物医学任务与实验方案（2026-12-17定向增补）
+
+[Autonomous biomedical research with an artificial intelligence agent](https://www.science.org/doi/10.1126/science.adz4351)，Science，2026-07-09在线、8月20日卷期发表。结合工具检索、规划和代码执行，支持多类生物医学分析及实验方案；人类仍设定目标并执行或监督实验。仅读官方结构化摘要、书目和代码声明，正文需订阅。8月21日更正补回附件蛋白设计Section O，本轮未读补回附件；[代码](https://github.com/snap-stanford/biomni)未运行，未复现。
 
 ## Nature 子刊
 
@@ -102,6 +112,10 @@
 ### 生物学Agent导读（2026-12-10定向增补）
 
 [AI agents for biology](https://www.nature.com/articles/s41592-026-03418-x)，Nature Methods，2026-12-07最终版，**This Month / Ai bytes栏目导读**。介绍LLM与科研工具如何连接生物学分析、文献阅读和研究探索，以Biomni、CellVoyager说明流程；不是新系统或新增实验验证。本轮仅可读官方导语、图注和书目信息，正文需订阅，未通读或复现。
+
+### OpenScientist：可审计的临床数据研究（2026-12-17定向增补）
+
+[An open agentic AI co-scientist for clinical and biomedical discovery](https://www.nature.com/articles/s41591-026-04808-6)，Nature Medicine，2026-11-16首次公开，12月15日最终版。根据研究者问题组织文献与数据分析，可自托管并检查执行过程。作者同时报告统计、领域解释和溯源问题，仍需专家监督；临床研究案例不等于已证明患者获益。本轮读取摘要、Discussion和数据/代码声明，部分数据需使用协议；[代码](https://github.com/openscientist-io/openscientist)未运行，未复现。
 
 ## 计算机会议
 
