@@ -925,6 +925,45 @@
       "evidence_level": "abstract",
       "code_url": "https://github.com/snap-stanford/biomni",
       "verification_note_zh": "Science官方可读页面确认Research Article、28位作者、2026-07-09在线版本及393(6813)卷期；2026-08-20为印刷日期，Crossref交叉核对。仅读结构化摘要、书目、数据/代码声明及更正：2026-08-21补回附件遗漏的蛋白设计Section O。正文需订阅，直连403，未核读补回附件或复现。"
+    },
+    {
+      "id": "deploybench",
+      "title": "DeployBench: Benchmarking LLM Agents for Research Artifact Deployment",
+      "short_name": "DeployBench",
+      "authors": [
+        "Yuanli Wang",
+        "Yaoyao Qian",
+        "Yue Zhang",
+        "Hanhan Zhou",
+        "Jindan Huang",
+        "Tianfu Fu",
+        "Qiuyang Mang",
+        "Huanzhi Mao",
+        "Wenhao Chai",
+        "Wendong Fan",
+        "Liqiang Jing"
+      ],
+      "year": 2026,
+      "venue": "Findings of EMNLP",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "track": "findings",
+      "publication_date": null,
+      "venue_note": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+      "url": "https://aclanthology.org/2026.findings-emnlp.707/",
+      "venue_reference_url": "https://aclanthology.org/2026.findings-emnlp.707/",
+      "doi": "10.18653/2026.findings-emnlp.707",
+      "summary_zh": "测试科研 Agent 能否从空白机器开始配置论文代码的依赖，并让指定实验跑出可检查的输出。作者发现，一类常见失败是 Agent 自行宣告完成，实际环境却未通过隐藏测试。通过部署测试也只代表指定实验能运行。",
+      "tags": [
+        "environment-setup",
+        "replication",
+        "benchmark"
+      ],
+      "metadata_basis": "official-acl-anthology",
+      "verified_on": "2026-12-18",
+      "evidence_level": "selected-full-text",
+      "code_url": "https://github.com/pentium3/DeployBench",
+      "verification_note_zh": "ACL Anthology 核对 11 位作者、DOI 和 Findings 分卷第 14848–14866 页。目录只列 2026 年 10 月，具体发表日留空。核读摘要和 PDF 第 9 页结论及限制。任务要求公开材料和可复核的目标，无法涵盖依赖私有资源的研究。未运行代码或复现实验。"
     }
   ],
   "incremental_updates": [
@@ -1014,6 +1053,13 @@
         "biomni"
       ],
       "scope_zh": "新增Nature Medicine OpenScientist与Science Biomni正式研究，记录版本、印刷日期及附件更正；原基础快照保持。"
+    },
+    {
+      "checked_on": "2026-12-18",
+      "added_ids": [
+        "deploybench"
+      ],
+      "scope_zh": "新增 DeployBench，单列 EMNLP 2026 Findings。核读部署验收与限制，保留原始快照。"
     }
   ]
 }

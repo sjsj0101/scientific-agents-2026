@@ -1,5 +1,10 @@
 # 更新记录
 
+## 2026-12-18
+
+- 新增 DeployBench 一篇，共 34 篇。单列 EMNLP 2026 Findings，基础快照保持。
+- EDITH 四项查询成功，零命中。新增来自 ACL Anthology，核读部署评估和局限选段，未复现。
+
 ## 2026-12-17
 
 - 新增OpenScientist与Biomni正式研究2篇，共33篇；Nature Medicine与Science原始研究单列。

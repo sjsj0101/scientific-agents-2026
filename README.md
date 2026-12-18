@@ -2,7 +2,7 @@
 
 面向科研 agent 的精选文献综述，覆盖文献检索、假设生成、实验执行、复现和研究可信度。
 
-**收录 33 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-17 · 中文导读**
+**收录 34 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-18 · 中文导读**
 
 | 来源 | 条目数 |
 |---|---:|
@@ -23,10 +23,11 @@
 | NeurIPS 2026 | 1 |
 | Nature Medicine | 1 |
 | Science 主刊研究 | 1 |
-| **合计** | **33** |
+| Findings of EMNLP | 1 |
+| **合计** | **34** |
 
 - 本页：完整中文综述、论文链接、能力边界与阅读顺序。
-- [结构化论文索引](data/papers.json)：33 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
+- [结构化论文索引](data/papers.json)：34 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
 - [维护说明](CONTRIBUTING.md)：收录标准、元数据含义及更新方式。
 - [更新记录](CHANGELOG.md)：快照版本与验证范围。
 
@@ -140,6 +141,10 @@
 ### Heuresis：科研搜索的质量与新颖性（2026-12-16定向增补）
 
 [Heuresis: Search Strategies for Autonomous AI Research Agents Across Quality, Diversity and Novelty](https://openreview.net/forum?id=8JKGunjhLy)，[NeurIPS 2026主会Poster](https://neurips.cc/virtual/2026/poster/155111)。比较六种搜索策略在三类机器学习研究任务中的质量、多样性与新颖性；作者报告各策略优势随任务变化，多样想法不保证同时新颖且高质量。新颖性依赖自动检索评价，算力预算与未调优配置限制结论范围。本轮读取[作者公开稿](https://arxiv.org/html/2606.25198)的评价、分析及限制选段；最终proceedings未核验，正式发表日留空，[作者代码](https://github.com/a-antoniades/Heuresis)未运行，未复现。
+
+### DeployBench 与科研代码部署（2026-12-18 定向增补）
+
+[DeployBench: Benchmarking LLM Agents for Research Artifact Deployment](https://aclanthology.org/2026.findings-emnlp.707/) 收录于 EMNLP 2026 Findings。测试科研 Agent 能否从空白机器开始配置论文代码的依赖，并让指定实验跑出可检查的输出。作者发现，一类常见失败是 Agent 自行宣告完成，实际环境却未通过隐藏测试。通过部署测试也只代表指定实验能运行。本轮核读[论文](https://aclanthology.org/2026.findings-emnlp.707.pdf)摘要、结论和限制。基准仅覆盖材料公开且能设置验收目标的任务，未执行[作者代码](https://github.com/pentium3/DeployBench)或复现实验。
 
 ## 研究趋势与阅读顺序
 
