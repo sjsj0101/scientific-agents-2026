@@ -964,6 +964,67 @@
       "evidence_level": "selected-full-text",
       "code_url": "https://github.com/pentium3/DeployBench",
       "verification_note_zh": "ACL Anthology 核对 11 位作者、DOI 和 Findings 分卷第 14848–14866 页。目录只列 2026 年 10 月，具体发表日留空。核读摘要和 PDF 第 9 页结论及限制。任务要求公开材料和可复核的目标，无法涵盖依赖私有资源的研究。未运行代码或复现实验。"
+    },
+    {
+      "id": "reig",
+      "title": "When Surprise Is Not Enough: Validation-Aware Rewards for LLM-Guided Scientific Discovery",
+      "short_name": "ReIG",
+      "authors": [
+        "Yifan Gao",
+        "Haoyue Li",
+        "Feng Yuan",
+        "Xin Gao"
+      ],
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "track": "main",
+      "publication_date": null,
+      "venue_note": "EMNLP 2026 主会",
+      "url": "https://aclanthology.org/2026.emnlp-main.245/",
+      "venue_reference_url": "https://aclanthology.org/2026.emnlp-main.245/",
+      "doi": "10.18653/2026.emnlp-main.245",
+      "summary_zh": "让科研 Agent 根据重抽样和零假设校准后仍然稳定的证据选择下一步探索方向。作者报告，在相同搜索策略下，这种反馈减少了把偶然现象当作发现的情况。",
+      "tags": [
+        "scientific-discovery",
+        "hypothesis-generation",
+        "evaluation"
+      ],
+      "metadata_basis": "official-acl-anthology",
+      "verified_on": "2026-12-20",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "ACL Anthology 核对作者、分卷、DOI 和页码 5596–5611。目录列 2026 年 10 月，具体发表日留空。核读摘要和正式 PDF 第 9 页限制选段。验证分数只是实用指标，诊断任务不能代表所有研究场景。未执行代码或复现。"
+    },
+    {
+      "id": "statefuldiscovery",
+      "title": "StatefulDiscovery: Evidence-Calibrated Claim Formation in Open-Ended Scientific Discovery",
+      "short_name": "StatefulDiscovery",
+      "authors": [
+        "Jiayao Chen",
+        "Shi Liu",
+        "Linyi Yang"
+      ],
+      "year": 2026,
+      "venue": "Findings of EMNLP",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "track": "findings",
+      "publication_date": null,
+      "venue_note": "Findings of EMNLP 2026",
+      "url": "https://aclanthology.org/2026.findings-emnlp.665/",
+      "venue_reference_url": "https://aclanthology.org/2026.findings-emnlp.665/",
+      "doi": "10.18653/2026.findings-emnlp.665",
+      "summary_zh": "把待查假设、已有证据和当前能支持的结论显式记下来，供 Agent 决定接下来查什么、哪些说法应暂缓。作者报告，在所测数据分析任务中，评估者认可的有价值且有证据支持的结论增多。",
+      "tags": [
+        "scientific-discovery",
+        "hypothesis-generation",
+        "evaluation"
+      ],
+      "metadata_basis": "official-acl-anthology",
+      "verified_on": "2026-12-20",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "ACL Anthology 核对作者、分卷、DOI 和页码 13953–13977。目录列 2026 年 10 月，具体发表日留空。核读摘要和正式 PDF 第 9 页限制选段。研究使用已采集的数据，未测试自主设计和采集新观测的全过程。未执行代码或复现。"
     }
   ],
   "incremental_updates": [
@@ -1060,6 +1121,14 @@
         "deploybench"
       ],
       "scope_zh": "新增 DeployBench，单列 EMNLP 2026 Findings。核读部署验收与限制，保留原始快照。"
+    },
+    {
+      "checked_on": "2026-12-20",
+      "added_ids": [
+        "reig",
+        "statefuldiscovery"
+      ],
+      "scope_zh": "新增 EMNLP 主会 ReIG 与 Findings 的 StatefulDiscovery，分别考察搜索反馈与结论的证据范围。保留基础快照。"
     }
   ]
 }

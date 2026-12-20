@@ -2,7 +2,7 @@
 
 面向科研 agent 的精选文献综述，覆盖文献检索、假设生成、实验执行、复现和研究可信度。
 
-**收录 34 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-18 · 中文导读**
+**收录 36 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-20 · 中文导读**
 
 | 来源 | 条目数 |
 |---|---:|
@@ -23,11 +23,12 @@
 | NeurIPS 2026 | 1 |
 | Nature Medicine | 1 |
 | Science 主刊研究 | 1 |
-| Findings of EMNLP | 1 |
-| **合计** | **34** |
+| EMNLP | 1 |
+| Findings of EMNLP | 2 |
+| **合计** | **36** |
 
 - 本页：完整中文综述、论文链接、能力边界与阅读顺序。
-- [结构化论文索引](data/papers.json)：34 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
+- [结构化论文索引](data/papers.json)：36 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
 - [维护说明](CONTRIBUTING.md)：收录标准、元数据含义及更新方式。
 - [更新记录](CHANGELOG.md)：快照版本与验证范围。
 
@@ -145,6 +146,14 @@
 ### DeployBench 与科研代码部署（2026-12-18 定向增补）
 
 [DeployBench: Benchmarking LLM Agents for Research Artifact Deployment](https://aclanthology.org/2026.findings-emnlp.707/) 收录于 EMNLP 2026 Findings。测试科研 Agent 能否从空白机器开始配置论文代码的依赖，并让指定实验跑出可检查的输出。作者发现，一类常见失败是 Agent 自行宣告完成，实际环境却未通过隐藏测试。通过部署测试也只代表指定实验能运行。本轮核读[论文](https://aclanthology.org/2026.findings-emnlp.707.pdf)摘要、结论和限制。基准仅覆盖材料公开且能设置验收目标的任务，未执行[作者代码](https://github.com/pentium3/DeployBench)或复现实验。
+
+### ReIG 如何筛选值得追踪的异常（2026-12-20 定向增补）
+
+[When Surprise Is Not Enough: Validation-Aware Rewards for LLM-Guided Scientific Discovery](https://aclanthology.org/2026.emnlp-main.245/) 收录于 EMNLP 2026 主会。让科研 Agent 根据重抽样和零假设校准后仍然稳定的证据选择下一步探索方向。作者报告，在相同搜索策略下，这种反馈减少了把偶然现象当作发现的情况。反馈指标仍需更多任务检验。本次核读摘要与[论文限制选段](https://aclanthology.org/2026.emnlp-main.245.pdf#page=9)，未复现。
+
+### StatefulDiscovery 如何管理证据与主张（2026-12-20 定向增补）
+
+[StatefulDiscovery: Evidence-Calibrated Claim Formation in Open-Ended Scientific Discovery](https://aclanthology.org/2026.findings-emnlp.665/) 收录于 Findings of EMNLP 2026。把待查假设、已有证据和当前能支持的结论显式记下来，供 Agent 决定接下来查什么、哪些说法应暂缓。作者报告，在所测数据分析任务中，评估者认可的有价值且有证据支持的结论增多。评估使用已有数据，未覆盖新观测的设计和采集。本次核读摘要与[论文限制选段](https://aclanthology.org/2026.findings-emnlp.665.pdf#page=9)，未复现。
 
 ## 研究趋势与阅读顺序
 

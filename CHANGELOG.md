@@ -1,5 +1,10 @@
 # 更新记录
 
+## 2026-12-20
+
+- 新增 ReIG 和 StatefulDiscovery 两篇，共 36 篇。分别列入 EMNLP 主会与 Findings。
+- EDITH 五项查询成功，零命中。两篇来自 ACL Anthology，核读摘要与局限选段，未复现。
+
 ## 2026-12-18
 
 - 新增 DeployBench 一篇，共 34 篇。单列 EMNLP 2026 Findings，基础快照保持。
