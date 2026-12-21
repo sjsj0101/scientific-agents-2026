@@ -1,5 +1,10 @@
 # 更新记录
 
+## 2026-12-21
+
+- 新增 EMNLP 主会 SciLENS 和 Communications AI & Computing 的弱引力透镜研究，共 38 篇。
+- EDITH 五项查询成功，零命中。两篇来自官方出版来源，核读摘要，未复现。
+
 ## 2026-12-20
 
 - 新增 ReIG 和 StatefulDiscovery 两篇，共 36 篇。分别列入 EMNLP 主会与 Findings。

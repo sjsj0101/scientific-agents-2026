@@ -2,7 +2,7 @@
 
 面向科研 agent 的精选文献综述，覆盖文献检索、假设生成、实验执行、复现和研究可信度。
 
-**收录 36 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-20 · 中文导读**
+**收录 38 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-21 · 中文导读**
 
 | 来源 | 条目数 |
 |---|---:|
@@ -23,12 +23,13 @@
 | NeurIPS 2026 | 1 |
 | Nature Medicine | 1 |
 | Science 主刊研究 | 1 |
-| EMNLP | 1 |
+| EMNLP | 2 |
+| Communications AI & Computing | 1 |
 | Findings of EMNLP | 2 |
-| **合计** | **36** |
+| **合计** | **38** |
 
 - 本页：完整中文综述、论文链接、能力边界与阅读顺序。
-- [结构化论文索引](data/papers.json)：36 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
+- [结构化论文索引](data/papers.json)：38 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
 - [维护说明](CONTRIBUTING.md)：收录标准、元数据含义及更新方式。
 - [更新记录](CHANGELOG.md)：快照版本与验证范围。
 
@@ -154,6 +155,14 @@
 ### StatefulDiscovery 如何管理证据与主张（2026-12-20 定向增补）
 
 [StatefulDiscovery: Evidence-Calibrated Claim Formation in Open-Ended Scientific Discovery](https://aclanthology.org/2026.findings-emnlp.665/) 收录于 Findings of EMNLP 2026。把待查假设、已有证据和当前能支持的结论显式记下来，供 Agent 决定接下来查什么、哪些说法应暂缓。作者报告，在所测数据分析任务中，评估者认可的有价值且有证据支持的结论增多。评估使用已有数据，未覆盖新观测的设计和采集。本次核读摘要与[论文限制选段](https://aclanthology.org/2026.findings-emnlp.665.pdf#page=9)，未复现。
+
+### SciLENS 怎样沿引文网络综合证据（2026-12-21 定向增补）
+
+[SciLENS: RL-Driven Autonomous Agents for Scientific Localized Evidence Navigation and Synthesis](https://aclanthology.org/2026.emnlp-main.589/) 收录于 EMNLP 2026 主会。SciLENS 在本地文献库里沿引文网络查找证据，用结构图组织跨论文线索，并通过强化学习训练检索规划。作者报告其在所测综合任务上的事实准确性优于开源基线。离线索引的覆盖和更新会影响能找到的证据，测试结果不能证明综述查全。本次核读出版摘要，未复现。
+
+### 弱引力透镜推断中，人类指导改变了什么（2026-12-21 定向增补）
+
+[Agent-driven discovery of a competitive weak lensing inference pipeline](https://www.nature.com/articles/s44488-026-00040-w) 收录于 Communications AI & Computing 第 1 卷第 31 号文章。多智能体在限时弱引力透镜挑战中提出方案、编写并运行代码，再根据评估结果修改宇宙学参数推断流程。作者报告，全自动探索未达到专家水平，加入人类指导后才在其中一项榜单领先。评估限于这项挑战，无法据此推断独立科研能力。本次核读出版摘要，未复现。
 
 ## 研究趋势与阅读顺序
 

@@ -1025,6 +1025,84 @@
       "verified_on": "2026-12-20",
       "evidence_level": "selected-full-text",
       "verification_note_zh": "ACL Anthology 核对作者、分卷、DOI 和页码 13953–13977。目录列 2026 年 10 月，具体发表日留空。核读摘要和正式 PDF 第 9 页限制选段。研究使用已采集的数据，未测试自主设计和采集新观测的全过程。未执行代码或复现。"
+    },
+    {
+      "id": "scilens",
+      "title": "SciLENS: RL-Driven Autonomous Agents for Scientific Localized Evidence Navigation and Synthesis",
+      "short_name": "SciLENS",
+      "authors": [
+        "Leqi Zheng",
+        "Jinbo Su",
+        "Yuying Li",
+        "Chaokun Wang",
+        "Weiping Wang",
+        "Haitao Li",
+        "Jiajun Zhang",
+        "Shannan Yan",
+        "Zhaolu Kang",
+        "Rong Fu",
+        "Jie Wu",
+        "Fang Niu",
+        "Hang Zhang"
+      ],
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "track": "main",
+      "publication_date": null,
+      "venue_note": "EMNLP 2026 主会",
+      "url": "https://aclanthology.org/2026.emnlp-main.589/",
+      "venue_reference_url": "https://aclanthology.org/2026.emnlp-main.589/",
+      "doi": "10.18653/2026.emnlp-main.589",
+      "summary_zh": "SciLENS 在本地文献库里沿引文网络查找证据，用结构图组织跨论文线索，并通过强化学习训练检索规划。作者报告其在所测综合任务上的事实准确性优于开源基线。离线索引的覆盖和更新会影响能找到的证据，测试结果不能证明综述查全。",
+      "tags": [
+        "literature-retrieval",
+        "review",
+        "tool-use",
+        "evaluation"
+      ],
+      "metadata_basis": "official-acl-anthology",
+      "verified_on": "2026-12-21",
+      "evidence_level": "abstract",
+      "verification_note_zh": "ACL Anthology 核对 EMNLP 主会、作者、DOI 和页码 13482–13526。具体发表日留空。核读出版摘要，未复现。"
+    },
+    {
+      "id": "weak-lensing-inference",
+      "title": "Agent-driven discovery of a competitive weak lensing inference pipeline",
+      "short_name": "Weak lensing inference",
+      "authors": [
+        "Thomas Borrett",
+        "Licong Xu",
+        "Andy Nilipour",
+        "Boris Bolliet",
+        "Sebastien Pierre",
+        "Erwan Allys",
+        "Celia Lecat",
+        "Biwei Dai",
+        "Po-Wen Chang",
+        "Wahid Bhimji"
+      ],
+      "year": 2026,
+      "venue": "Communications AI & Computing",
+      "publication_type": "journal-research",
+      "publication_status": "published",
+      "publication_date": "2026-12-15",
+      "venue_note": "Communications AI & Computing 第 1 卷第 31 号文章",
+      "url": "https://www.nature.com/articles/s44488-026-00040-w",
+      "venue_reference_url": "https://www.nature.com/articles/s44488-026-00040-w",
+      "doi": "10.1038/s44488-026-00040-w",
+      "summary_zh": "多智能体在限时弱引力透镜挑战中提出方案、编写并运行代码，再根据评估结果修改宇宙学参数推断流程。作者报告，全自动探索未达到专家水平，加入人类指导后才在其中一项榜单领先。评估限于这项挑战，无法据此推断独立科研能力。",
+      "tags": [
+        "multi-agent",
+        "data-analysis",
+        "code-execution",
+        "human-agent-collaboration"
+      ],
+      "metadata_basis": "official-publisher-page",
+      "verified_on": "2026-12-21",
+      "evidence_level": "abstract",
+      "verification_note_zh": "核对期刊文章页的摘要、文章号与出版日期，按 Crossref 登记顺序核对十位作者和 DOI。未复现。"
     }
   ],
   "incremental_updates": [
@@ -1129,6 +1207,14 @@
         "statefuldiscovery"
       ],
       "scope_zh": "新增 EMNLP 主会 ReIG 与 Findings 的 StatefulDiscovery，分别考察搜索反馈与结论的证据范围。保留基础快照。"
+    },
+    {
+      "checked_on": "2026-12-21",
+      "added_ids": [
+        "scilens",
+        "weak-lensing-inference"
+      ],
+      "scope_zh": "新增 SciLENS 和弱引力透镜参数推断两项研究，区分文献综合与需要人类指导的科研流程。"
     }
   ]
 }
