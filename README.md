@@ -2,7 +2,7 @@
 
 面向科研 agent 的精选文献综述，覆盖文献检索、假设生成、实验执行、复现和研究可信度。
 
-**收录 38 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-21 · 中文导读**
+**收录 40 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-23 · 中文导读**
 
 | 来源 | 条目数 |
 |---|---:|
@@ -24,12 +24,14 @@
 | Nature Medicine | 1 |
 | Science 主刊研究 | 1 |
 | EMNLP | 2 |
+| IJCNLP-AACL | 1 |
+| Findings of ACL | 1 |
 | Communications AI & Computing | 1 |
 | Findings of EMNLP | 2 |
-| **合计** | **38** |
+| **合计** | **40** |
 
 - 本页：完整中文综述、论文链接、能力边界与阅读顺序。
-- [结构化论文索引](data/papers.json)：38 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
+- [结构化论文索引](data/papers.json)：40 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
 - [维护说明](CONTRIBUTING.md)：收录标准、元数据含义及更新方式。
 - [更新记录](CHANGELOG.md)：快照版本与验证范围。
 
@@ -163,6 +165,14 @@
 ### 弱引力透镜推断中，人类指导改变了什么（2026-12-21 定向增补）
 
 [Agent-driven discovery of a competitive weak lensing inference pipeline](https://www.nature.com/articles/s44488-026-00040-w) 收录于 Communications AI & Computing 第 1 卷第 31 号文章。多智能体在限时弱引力透镜挑战中提出方案、编写并运行代码，再根据评估结果修改宇宙学参数推断流程。作者报告，全自动探索未达到专家水平，加入人类指导后才在其中一项榜单领先。评估限于这项挑战，无法据此推断独立科研能力。本次核读出版摘要，未复现。
+
+### YouRA 如何追溯实验依据（2026-12-23 定向增补）
+
+[YouRA: A Persistent-State Architecture for Evidence-Traceable Autonomous Research Agents](https://aclanthology.org/2026.aacl-long.286/) 收录于 IJCNLP-AACL 2026 主会长文。YouRA 持续保存假设、实验记录和失败原因，用独立控制器决定何时修复或重做实验。作者报告，在 MLR-Bench 指定的端到端任务子集上，这一设计提高了综合评分。自动诊断可以帮助追溯证据，仍需人工核对科研主张。本次核读出版摘要，未复现。
+
+### ResearchBench 如何评估假设生成（2026-12-23 定向增补）
+
+[ResearchBench: Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition](https://aclanthology.org/2026.findings-acl.644/) 收录于 Findings of ACL 2026。ResearchBench 将提出假设拆成检索启发材料、组合假设和排序三项任务。作者用已有论文构建样本，报告模型较擅长找出相关启发。学科选择受数据可得性影响，找回已发表线索也无法证明智能体能独立验证新假设。本次核读摘要与论文局限选段，未复现。
 
 ## 研究趋势与阅读顺序
 

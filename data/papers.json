@@ -1103,6 +1103,72 @@
       "verified_on": "2026-12-21",
       "evidence_level": "abstract",
       "verification_note_zh": "核对期刊文章页的摘要、文章号与出版日期，按 Crossref 登记顺序核对十位作者和 DOI。未复现。"
+    },
+    {
+      "id": "youra",
+      "title": "YouRA: A Persistent-State Architecture for Evidence-Traceable Autonomous Research Agents",
+      "short_name": "YouRA",
+      "authors": [
+        "Yoonkyu Woo",
+        "Woojin Lee",
+        "Jin-Xia Huang"
+      ],
+      "year": 2026,
+      "venue": "IJCNLP-AACL",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "track": "main",
+      "publication_date": null,
+      "venue_note": "IJCNLP-AACL 2026 主会长文",
+      "url": "https://aclanthology.org/2026.aacl-long.286/",
+      "venue_reference_url": "https://aclanthology.org/2026.aacl-long.286/",
+      "summary_zh": "YouRA 持续保存假设、实验记录和失败原因，用独立控制器决定何时修复或重做实验。作者报告，在 MLR-Bench 指定的端到端任务子集上，这一设计提高了综合评分。自动诊断可以帮助追溯证据，仍需人工核对科研主张。",
+      "tags": [
+        "research-memory",
+        "experimental-workflows",
+        "research-reliability"
+      ],
+      "metadata_basis": "official-acl-anthology",
+      "verified_on": "2026-12-23",
+      "evidence_level": "abstract",
+      "verification_note_zh": "ACL Anthology 核对 IJCNLP-AACL 主会长文卷、作者、6310–6330 页和出版摘要。目录列 11 月，DOI 栏为空。具体发表日留空，未复现。"
+    },
+    {
+      "id": "researchbench",
+      "title": "ResearchBench: Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition",
+      "short_name": "ResearchBench",
+      "authors": [
+        "Yujie Liu",
+        "Zonglin Yang",
+        "Tong Xie",
+        "Jinjie Ni",
+        "Ben Gao",
+        "Yuqiang Li",
+        "Shixiang Tang",
+        "Wanli Ouyang",
+        "Erik Cambria",
+        "Dongzhan Zhou"
+      ],
+      "year": 2026,
+      "venue": "Findings of ACL",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "track": "findings",
+      "publication_date": null,
+      "venue_note": "Findings of ACL 2026",
+      "url": "https://aclanthology.org/2026.findings-acl.644/",
+      "venue_reference_url": "https://aclanthology.org/2026.findings-acl.644/",
+      "summary_zh": "ResearchBench 将提出假设拆成检索启发材料、组合假设和排序三项任务。作者用已有论文构建样本，报告模型较擅长找出相关启发。学科选择受数据可得性影响，找回已发表线索也无法证明智能体能独立验证新假设。",
+      "tags": [
+        "benchmark",
+        "hypothesis-generation",
+        "literature-retrieval"
+      ],
+      "metadata_basis": "official-acl-anthology",
+      "verified_on": "2026-12-23",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "ACL Anthology 核对 Findings 分卷、作者、DOI 和 13187–13207 页。核读摘要与正式 PDF 第 9 页局限。具体发表日留空，未复现。",
+      "doi": "10.18653/v1/2026.findings-acl.644"
     }
   ],
   "incremental_updates": [
@@ -1215,6 +1281,14 @@
         "weak-lensing-inference"
       ],
       "scope_zh": "新增 SciLENS 和弱引力透镜参数推断两项研究，区分文献综合与需要人类指导的科研流程。"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "added_ids": [
+        "youra",
+        "researchbench"
+      ],
+      "scope_zh": "新增 IJCNLP-AACL 主会 YouRA 与 Findings of ACL 的 ResearchBench。分别考察实验记录和假设提出。"
     }
   ]
 }

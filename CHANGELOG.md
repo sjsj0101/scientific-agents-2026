@@ -1,5 +1,10 @@
 # 更新记录
 
+## 2026-12-23
+
+- 新增主会长文 YouRA 和 Findings 论文 ResearchBench，共 40 篇。
+- EDITH 五项查询成功，零命中。两篇来自 ACL Anthology，具体发表日均留空，未复现。
+
 ## 2026-12-21
 
 - 新增 EMNLP 主会 SciLENS 和 Communications AI & Computing 的弱引力透镜研究，共 38 篇。
