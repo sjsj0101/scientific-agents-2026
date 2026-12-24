@@ -1,5 +1,10 @@
 # 更新记录
 
+## 2026-12-24
+
+- 新增 Findings of ACL 论文 HiRAS、EMNLP 主会 Ideation Arena 和一篇 AI 科研系统综述，共 43 篇。
+- EDITH 五项查询成功，零命中。三篇来自 ACL Anthology，核读摘要及局限选段，未复现。
+
 ## 2026-12-23
 
 - 新增主会长文 YouRA 和 Findings 论文 ResearchBench，共 40 篇。

@@ -2,7 +2,7 @@
 
 面向科研 agent 的精选文献综述，覆盖文献检索、假设生成、实验执行、复现和研究可信度。
 
-**收录 40 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-23 · 中文导读**
+**收录 43 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-24 · 中文导读**
 
 | 来源 | 条目数 |
 |---|---:|
@@ -23,15 +23,15 @@
 | NeurIPS 2026 | 1 |
 | Nature Medicine | 1 |
 | Science 主刊研究 | 1 |
-| EMNLP | 2 |
+| EMNLP | 4 |
 | IJCNLP-AACL | 1 |
-| Findings of ACL | 1 |
+| Findings of ACL | 2 |
 | Communications AI & Computing | 1 |
 | Findings of EMNLP | 2 |
-| **合计** | **40** |
+| **合计** | **43** |
 
 - 本页：完整中文综述、论文链接、能力边界与阅读顺序。
-- [结构化论文索引](data/papers.json)：40 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
+- [结构化论文索引](data/papers.json)：43 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
 - [维护说明](CONTRIBUTING.md)：收录标准、元数据含义及更新方式。
 - [更新记录](CHANGELOG.md)：快照版本与验证范围。
 
@@ -173,6 +173,18 @@
 ### ResearchBench 如何评估假设生成（2026-12-23 定向增补）
 
 [ResearchBench: Benchmarking LLMs in Scientific Discovery via Inspiration-Based Task Decomposition](https://aclanthology.org/2026.findings-acl.644/) 收录于 Findings of ACL 2026。ResearchBench 将提出假设拆成检索启发材料、组合假设和排序三项任务。作者用已有论文构建样本，报告模型较擅长找出相关启发。学科选择受数据可得性影响，找回已发表线索也无法证明智能体能独立验证新假设。本次核读摘要与论文局限选段，未复现。
+
+### HiRAS 怎样组织从论文到代码的复现（2026-12-24 定向增补）
+
+[HiRAS: A Hierarchical Multi-Agent Framework for Paper-to-Code Generation and Execution](https://aclanthology.org/2026.findings-acl.377/) 收录于 Findings of ACL 2026。HiRAS 让管理智能体协调论文理解、代码生成和执行，并借助原始代码仓库的信息改进复现评分。作者报告新流程在所测基准上有改善。层级协调可能增加推理开销，基准得分仍需与实际实验结果核对。本次核读摘要与[局限选段](https://aclanthology.org/2026.findings-acl.377.pdf#page=9)，未复现。
+
+### Ideation Arena 怎样比较研究构思（2026-12-24 定向增补）
+
+[Ideation Arena: Evaluating LLM-driven Research Ideation with Battle-style Human Expert Annotation](https://aclanthology.org/2026.emnlp-main.688/) 收录于 EMNLP 2026 主会。作者给模型与智能体提供相同文献背景，让研究者盲评成对的研究构思。有些智能体能提高基础模型的排名，另一些则没有改善。排名对应当时的模型版本和评审偏好，想法能否经受实验检验仍是另一个问题。本次核读摘要与[局限选段](https://aclanthology.org/2026.emnlp-main.688.pdf#page=9)，未复现。
+
+### 怎样审查科研智能体的执行证据（2026-12-24 定向增补）
+
+[How Far Are AI Scientists from Changing the World? A Survey of Autonomous Scientific Discovery](https://aclanthology.org/2026.emnlp-main.1285/) 收录于 EMNLP 2026 主会。这篇综述沿知识获取、假设生成、实验验证和系统改进四个环节整理科研智能体。作者建议比较系统时检查执行记录、证据来源和人工控制点。部分系统的材料仍是预印本或开源项目，综述中的评价只反映当时的证据。本次核读摘要与[局限选段](https://aclanthology.org/2026.emnlp-main.1285.pdf#page=9)，未复现。
 
 ## 研究趋势与阅读顺序
 

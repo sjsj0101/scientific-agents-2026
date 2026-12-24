@@ -1169,6 +1169,126 @@
       "evidence_level": "selected-full-text",
       "verification_note_zh": "ACL Anthology 核对 Findings 分卷、作者、DOI 和 13187–13207 页。核读摘要与正式 PDF 第 9 页局限。具体发表日留空，未复现。",
       "doi": "10.18653/v1/2026.findings-acl.644"
+    },
+    {
+      "id": "hiras",
+      "title": "HiRAS: A Hierarchical Multi-Agent Framework for Paper-to-Code Generation and Execution",
+      "short_name": "HiRAS",
+      "authors": [
+        "Hanhua Hong",
+        "Yizhi LI",
+        "Jiaoyan Chen",
+        "Sophia Ananiadou",
+        "Xiaoli Li",
+        "Jung-jae Kim",
+        "Chenghua Lin"
+      ],
+      "year": 2026,
+      "venue": "Findings of ACL",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "track": "findings",
+      "publication_date": null,
+      "venue_note": "Findings of ACL 2026",
+      "url": "https://aclanthology.org/2026.findings-acl.377/",
+      "venue_reference_url": "https://aclanthology.org/2026.findings-acl.377/",
+      "doi": "10.18653/v1/2026.findings-acl.377",
+      "summary_zh": "HiRAS 让管理智能体协调论文理解、代码生成和执行，并借助原始代码仓库的信息改进复现评分。作者报告新流程在所测基准上有改善。层级协调可能增加推理开销，基准得分仍需与实际实验结果核对。",
+      "tags": [
+        "replication",
+        "code-execution",
+        "multi-agent",
+        "evaluation"
+      ],
+      "metadata_basis": "official-acl-anthology",
+      "verified_on": "2026-12-24",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "ACL Anthology 核对分卷、作者、DOI 和页码 7624–7652。核读摘要和正式 PDF 第 9 页局限，具体发表日留空。未执行代码或复现。"
+    },
+    {
+      "id": "ideation-arena",
+      "title": "Ideation Arena: Evaluating LLM-driven Research Ideation with Battle-style Human Expert Annotation",
+      "short_name": "Ideation Arena",
+      "authors": [
+        "Zhiyu Chen",
+        "Keyu Zhao",
+        "Jigao Fu",
+        "Dong Liang",
+        "Yanbiao Wu",
+        "Jiaoyang Li",
+        "Haidong Xue",
+        "Xinhua Zeng",
+        "Yuanyi Zhen",
+        "Fengli Xu",
+        "Yong Li"
+      ],
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "track": "main",
+      "publication_date": null,
+      "venue_note": "EMNLP 2026 主会",
+      "url": "https://aclanthology.org/2026.emnlp-main.688/",
+      "venue_reference_url": "https://aclanthology.org/2026.emnlp-main.688/",
+      "doi": "10.18653/2026.emnlp-main.688",
+      "summary_zh": "作者给模型与智能体提供相同文献背景，让研究者盲评成对的研究构思。有些智能体能提高基础模型的排名，另一些则没有改善。排名对应当时的模型版本和评审偏好，想法能否经受实验检验仍是另一个问题。",
+      "tags": [
+        "ideation",
+        "evaluation",
+        "benchmark"
+      ],
+      "metadata_basis": "official-acl-anthology",
+      "verified_on": "2026-12-24",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "ACL Anthology 核对分卷、作者、DOI 和页码 15825–15849。核读摘要和正式 PDF 第 9 页局限，具体发表日留空。未执行代码或复现。"
+    },
+    {
+      "id": "ai-scientists-audit-survey",
+      "title": "How Far Are AI Scientists from Changing the World? A Survey of Autonomous Scientific Discovery",
+      "short_name": "AI scientists survey",
+      "authors": [
+        "Qiujie Xie",
+        "Yixuan Weng",
+        "Minjun Zhu",
+        "Junying Fang",
+        "Fuchen Shen",
+        "Shulin Huang",
+        "Zhen Lin",
+        "Zhouyang Wang",
+        "Shichen Li",
+        "Jiahui Zhou",
+        "Zilan Mao",
+        "Sifan Liu",
+        "Zhenhao Liu",
+        "Dalv Yin",
+        "Fanjunduo Wei",
+        "Zhiyuan Ning",
+        "Zijie Yang",
+        "Linyi Yang",
+        "Jian Wu",
+        "Yue Zhang"
+      ],
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "track": "main",
+      "publication_date": null,
+      "venue_note": "EMNLP 2026 主会",
+      "url": "https://aclanthology.org/2026.emnlp-main.1285/",
+      "venue_reference_url": "https://aclanthology.org/2026.emnlp-main.1285/",
+      "doi": "10.18653/2026.emnlp-main.1285",
+      "summary_zh": "这篇综述沿知识获取、假设生成、实验验证和系统改进四个环节整理科研智能体。作者建议比较系统时检查执行记录、证据来源和人工控制点。部分系统的材料仍是预印本或开源项目，综述中的评价只反映当时的证据。",
+      "tags": [
+        "review",
+        "autonomous-research",
+        "reproducibility"
+      ],
+      "metadata_basis": "official-acl-anthology",
+      "verified_on": "2026-12-24",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "ACL Anthology 核对分卷、作者、DOI 和页码 29272–29288。核读摘要和正式 PDF 第 9 页局限，具体发表日留空。未执行代码或复现。"
     }
   ],
   "incremental_updates": [
@@ -1289,6 +1409,15 @@
         "researchbench"
       ],
       "scope_zh": "新增 IJCNLP-AACL 主会 YouRA 与 Findings of ACL 的 ResearchBench。分别考察实验记录和假设提出。"
+    },
+    {
+      "checked_on": "2026-12-24",
+      "added_ids": [
+        "hiras",
+        "ideation-arena",
+        "ai-scientists-audit-survey"
+      ],
+      "scope_zh": "新增 HiRAS、Ideation Arena 和 AI 科研系统综述。区分复现基准、专家偏好与综述证据。"
     }
   ]
 }
