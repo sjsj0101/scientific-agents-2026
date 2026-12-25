@@ -1,5 +1,10 @@
 # 更新记录
 
+## 2026-12-25
+
+- 新增 EMNLP 主会论文 Read the Paper, Write the Code 和 ReproRepo，共 45 篇。
+- EDITH 五项查询成功，零命中。两篇来自 ACL Anthology。前者核读摘要与部分正文，后者仅核读摘要，未复现。
+
 ## 2026-12-24
 
 - 新增 Findings of ACL 论文 HiRAS、EMNLP 主会 Ideation Arena 和一篇 AI 科研系统综述，共 43 篇。

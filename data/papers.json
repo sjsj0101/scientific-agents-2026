@@ -1289,6 +1289,73 @@
       "verified_on": "2026-12-24",
       "evidence_level": "selected-full-text",
       "verification_note_zh": "ACL Anthology 核对分卷、作者、DOI 和页码 29272–29288。核读摘要和正式 PDF 第 9 页局限，具体发表日留空。未执行代码或复现。"
+    },
+    {
+      "id": "kohler-2026-agentic-reproduction",
+      "title": "Read the Paper, Write the Code: Agentic Reproduction of Social-Science Results",
+      "short_name": "Read the Paper, Write the Code",
+      "authors": [
+        "Benjamin Kohler",
+        "David Zollikofer",
+        "Johanna Einsiedler",
+        "Alexander Miserlis Hoyle",
+        "Elliott Ash"
+      ],
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "track": "main",
+      "publication_date": null,
+      "venue_note": "EMNLP 2026 主会",
+      "url": "https://aclanthology.org/2026.emnlp-main.433/",
+      "venue_reference_url": "https://aclanthology.org/2026.emnlp-main.433/",
+      "doi": "10.18653/2026.emnlp-main.433",
+      "summary_zh": "作者先从论文抽取方法说明，只让执行智能体接触说明和原始数据，再逐格核对重建的表格。作者报告，在人工已验证可复现的社科论文中，结果随模型和执行框架而变。差异既可能来自程序错误，也可能来自原文遗漏的操作细节。样本经过预筛，无法据此估计一般论文的复现率。",
+      "tags": [
+        "reproduction",
+        "social-science",
+        "code-generation"
+      ],
+      "metadata_basis": "official-acl-anthology",
+      "verified_on": "2026-12-25",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "ACL Anthology 核对主会、作者、DOI 和页码 9939–9980。核读摘要及正式 PDF 第 8 页误差归因。具体发表日留空，未复现。"
+    },
+    {
+      "id": "li-2026-reprorepo",
+      "title": "ReproRepo: Scaling Reproducibility Audits with GitHub Repository Issues",
+      "short_name": "ReproRepo",
+      "authors": [
+        "Shanda Li",
+        "Qiuhong Anna Wei",
+        "Jingwu Tang",
+        "Valerie Chen",
+        "Nihar B Shah",
+        "Tim Dettmers",
+        "Yiming Yang",
+        "Ameet Talwalkar"
+      ],
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "track": "main",
+      "publication_date": null,
+      "venue_note": "EMNLP 2026 主会",
+      "url": "https://aclanthology.org/2026.emnlp-main.2423/",
+      "venue_reference_url": "https://aclanthology.org/2026.emnlp-main.2423/",
+      "doi": "10.18653/2026.emnlp-main.2423",
+      "summary_zh": "ReproRepo 把研究者在 GitHub 提出的问题用作参照，检查智能体能否从论文与代码中找出复现障碍。作者报告，智能体常能指出相关环节，但精确定位错误仍有困难。未报告的问题可能遗漏，静态检查命中也无法证明实验能跑通。",
+      "tags": [
+        "reproducibility",
+        "repository-audit",
+        "machine-learning"
+      ],
+      "metadata_basis": "official-acl-anthology",
+      "verified_on": "2026-12-25",
+      "evidence_level": "abstract",
+      "verification_note_zh": "ACL Anthology 核对主会、作者、DOI 和页码 55018–55036。仅核读正式出版摘要。具体发表日留空，未复现。"
     }
   ],
   "incremental_updates": [
@@ -1418,6 +1485,14 @@
         "ai-scientists-audit-survey"
       ],
       "scope_zh": "新增 HiRAS、Ideation Arena 和 AI 科研系统综述。区分复现基准、专家偏好与综述证据。"
+    },
+    {
+      "checked_on": "2026-12-25",
+      "added_ids": [
+        "kohler-2026-agentic-reproduction",
+        "li-2026-reprorepo"
+      ],
+      "scope_zh": "新增两篇 EMNLP 主会研究，区分从方法说明重建结果与静态排查代码障碍。"
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 面向科研 agent 的精选文献综述，覆盖文献检索、假设生成、实验执行、复现和研究可信度。
 
-**收录 43 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-24 · 中文导读**
+**收录 45 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-25 · 中文导读**
 
 | 来源 | 条目数 |
 |---|---:|
@@ -23,15 +23,15 @@
 | NeurIPS 2026 | 1 |
 | Nature Medicine | 1 |
 | Science 主刊研究 | 1 |
-| EMNLP | 4 |
+| EMNLP | 6 |
 | IJCNLP-AACL | 1 |
 | Findings of ACL | 2 |
 | Communications AI & Computing | 1 |
 | Findings of EMNLP | 2 |
-| **合计** | **43** |
+| **合计** | **45** |
 
 - 本页：完整中文综述、论文链接、能力边界与阅读顺序。
-- [结构化论文索引](data/papers.json)：43 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
+- [结构化论文索引](data/papers.json)：45 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
 - [维护说明](CONTRIBUTING.md)：收录标准、元数据含义及更新方式。
 - [更新记录](CHANGELOG.md)：快照版本与验证范围。
 
@@ -185,6 +185,12 @@
 ### 怎样审查科研智能体的执行证据（2026-12-24 定向增补）
 
 [How Far Are AI Scientists from Changing the World? A Survey of Autonomous Scientific Discovery](https://aclanthology.org/2026.emnlp-main.1285/) 收录于 EMNLP 2026 主会。这篇综述沿知识获取、假设生成、实验验证和系统改进四个环节整理科研智能体。作者建议比较系统时检查执行记录、证据来源和人工控制点。部分系统的材料仍是预印本或开源项目，综述中的评价只反映当时的证据。本次核读摘要与[局限选段](https://aclanthology.org/2026.emnlp-main.1285.pdf#page=9)，未复现。
+
+### 科研复现的两种检验（2026-12-25 定向增补）
+
+[Read the Paper, Write the Code: Agentic Reproduction of Social-Science Results](https://aclanthology.org/2026.emnlp-main.433/) 收录于 EMNLP 2026 主会。作者先从论文抽取方法说明，只让执行智能体接触说明和原始数据，再逐格核对重建的表格。作者报告，在人工已验证可复现的社科论文中，结果随模型和执行框架而变。差异既可能来自程序错误，也可能来自原文遗漏的操作细节。样本经过预筛，无法据此估计一般论文的复现率。本次核读摘要与[差异归因选段](https://aclanthology.org/2026.emnlp-main.433.pdf#page=8)，未复现。
+
+[ReproRepo: Scaling Reproducibility Audits with GitHub Repository Issues](https://aclanthology.org/2026.emnlp-main.2423/) 收录于 EMNLP 2026 主会。ReproRepo 把研究者在 GitHub 提出的问题用作参照，检查智能体能否从论文与代码中找出复现障碍。作者报告，智能体常能指出相关环节，但精确定位错误仍有困难。未报告的问题可能遗漏，静态检查命中也无法证明实验能跑通。本次仅核读出版摘要，未复现。
 
 ## 研究趋势与阅读顺序
 
