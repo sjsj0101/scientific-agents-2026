@@ -2,7 +2,7 @@
 
 面向科研 agent 的精选文献综述，覆盖文献检索、假设生成、实验执行、复现和研究可信度。
 
-**收录 45 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-25 · 中文导读**
+**收录 48 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-26 · 中文导读**
 
 | 来源 | 条目数 |
 |---|---:|
@@ -25,13 +25,13 @@
 | Science 主刊研究 | 1 |
 | EMNLP | 6 |
 | IJCNLP-AACL | 1 |
-| Findings of ACL | 2 |
+| Findings of ACL | 4 |
 | Communications AI & Computing | 1 |
-| Findings of EMNLP | 2 |
-| **合计** | **45** |
+| Findings of EMNLP | 3 |
+| **合计** | **48** |
 
 - 本页：完整中文综述、论文链接、能力边界与阅读顺序。
-- [结构化论文索引](data/papers.json)：45 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
+- [结构化论文索引](data/papers.json)：48 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
 - [维护说明](CONTRIBUTING.md)：收录标准、元数据含义及更新方式。
 - [更新记录](CHANGELOG.md)：快照版本与验证范围。
 
@@ -191,6 +191,16 @@
 [Read the Paper, Write the Code: Agentic Reproduction of Social-Science Results](https://aclanthology.org/2026.emnlp-main.433/) 收录于 EMNLP 2026 主会。作者先从论文抽取方法说明，只让执行智能体接触说明和原始数据，再逐格核对重建的表格。作者报告，在人工已验证可复现的社科论文中，结果随模型和执行框架而变。差异既可能来自程序错误，也可能来自原文遗漏的操作细节。样本经过预筛，无法据此估计一般论文的复现率。本次核读摘要与[差异归因选段](https://aclanthology.org/2026.emnlp-main.433.pdf#page=8)，未复现。
 
 [ReproRepo: Scaling Reproducibility Audits with GitHub Repository Issues](https://aclanthology.org/2026.emnlp-main.2423/) 收录于 EMNLP 2026 主会。ReproRepo 把研究者在 GitHub 提出的问题用作参照，检查智能体能否从论文与代码中找出复现障碍。作者报告，智能体常能指出相关环节，但精确定位错误仍有困难。未报告的问题可能遗漏，静态检查命中也无法证明实验能跑通。本次仅核读出版摘要，未复现。
+
+### 从找证据到设计对照实验（2026-12-26 定向增补）
+
+[SciExplore: Evaluating Autonomous Agents from Scientific Navigation to Information Integration](https://aclanthology.org/2026.findings-acl.1117/) 收录于 Findings of ACL 2026。SciExplore 让智能体在科研数据库里找实体，辨认线索含糊的文献，补全引文，再把多个来源整理成结构化证据。作者报告，任务转向跨来源综合时表现明显下降。专家选定的题目只覆盖部分检索流程，单条文献找得准也不能保证综合结论可靠。 参见[跨来源综合](https://aclanthology.org/2026.findings-acl.1117.pdf#page=6)。
+
+[AblationBench: Evaluating Automated Planning of Ablations in Empirical AI Research](https://aclanthology.org/2026.findings-emnlp.1436/) 收录于 Findings of EMNLP 2026。AblationBench 分别让模型根据方法段设计消融实验，以及从完整论文中找出缺少的对照。作者报告，两个任务的表现排序不同，所测智能体方案也未超过逐步推理提示。自动评分和人工判断只部分一致，论文里已有的实验也未必穷尽合理设计。 参见[自动评分的局限](https://aclanthology.org/2026.findings-emnlp.1436.pdf#page=9)。
+
+[AI Agents for the Science of Science: A Survey of Tasks, Architectures, Evaluations, and Challenges](https://aclanthology.org/2026.findings-acl.1804/) 收录于 Findings of ACL 2026。这篇综述把科研智能体的用途分成两类。一类模拟研究者如何引用、合作和形成社群，另一类调用工具协助处理科研数据。作者梳理了各类系统的评价方法和数据偏差。选择系统时，模拟行为应对照实际记录，工具输出则要能回查数据和操作步骤。综述本身不提供统一的性能对照。 参见[综述范围](https://aclanthology.org/2026.findings-acl.1804.pdf#page=9)。
+
+本次核读摘要与所列正文选段，未独立复现。三篇均属于 Findings 分卷。
 
 ## 研究趋势与阅读顺序
 

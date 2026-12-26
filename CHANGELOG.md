@@ -1,5 +1,10 @@
 # 更新记录
 
+## 2026-12-26
+
+- 新增 ACL Findings 的 SciExplore、科学学智能体综述和 EMNLP Findings 的 AblationBench，合计 48 篇。
+- EDITH 五项查询成功，零命中。三篇来自 ACL Anthology，核读摘要与部分正文，未复现。
+
 ## 2026-12-25
 
 - 新增 EMNLP 主会论文 Read the Paper, Write the Code 和 ReproRepo，共 45 篇。

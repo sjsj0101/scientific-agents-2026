@@ -1356,6 +1356,102 @@
       "verified_on": "2026-12-25",
       "evidence_level": "abstract",
       "verification_note_zh": "ACL Anthology 核对主会、作者、DOI 和页码 55018–55036。仅核读正式出版摘要。具体发表日留空，未复现。"
+    },
+    {
+      "id": "tang-2026-sciexplore",
+      "title": "SciExplore: Evaluating Autonomous Agents from Scientific Navigation to Information Integration",
+      "short_name": "SciExplore",
+      "authors": [
+        "Yinhao Tang",
+        "Youqing Fang",
+        "Yanan Sun",
+        "Wenran Liu",
+        "Weiming Zhang",
+        "Bin Liu",
+        "Kuikun Liu",
+        "Wenwei Zhang",
+        "Kai Chen"
+      ],
+      "year": 2026,
+      "venue": "Findings of ACL",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "track": "findings",
+      "publication_date": null,
+      "venue_note": "Findings of ACL 2026",
+      "url": "https://aclanthology.org/2026.findings-acl.1117/",
+      "venue_reference_url": "https://aclanthology.org/2026.findings-acl.1117/",
+      "doi": "10.18653/v1/2026.findings-acl.1117",
+      "summary_zh": "SciExplore 让智能体在科研数据库里找实体，辨认线索含糊的文献，补全引文，再把多个来源整理成结构化证据。作者报告，任务转向跨来源综合时表现明显下降。专家选定的题目只覆盖部分检索流程，单条文献找得准也不能保证综合结论可靠。",
+      "tags": [
+        "scientific-search",
+        "evidence-synthesis",
+        "benchmark"
+      ],
+      "metadata_basis": "official-acl-anthology",
+      "verified_on": "2026-12-26",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "ACL Anthology 核对 Findings 分卷、作者、DOI 和页码 22249–22273。核读摘要及正式 PDF 第 6 页的跨来源综合分析。具体发表日留空，未复现。",
+      "arxiv_id": "2607.20926"
+    },
+    {
+      "id": "abramovich-2026-ablationbench",
+      "title": "AblationBench: Evaluating Automated Planning of Ablations in Empirical AI Research",
+      "short_name": "AblationBench",
+      "authors": [
+        "Talor Abramovich",
+        "Gal Chechik"
+      ],
+      "year": 2026,
+      "venue": "Findings of EMNLP",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "track": "findings",
+      "publication_date": null,
+      "venue_note": "Findings of EMNLP 2026",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1436/",
+      "venue_reference_url": "https://aclanthology.org/2026.findings-emnlp.1436/",
+      "doi": "10.18653/2026.findings-emnlp.1436",
+      "summary_zh": "AblationBench 分别让模型根据方法段设计消融实验，以及从完整论文中找出缺少的对照。作者报告，两个任务的表现排序不同，所测智能体方案也未超过逐步推理提示。自动评分和人工判断只部分一致，论文里已有的实验也未必穷尽合理设计。",
+      "tags": [
+        "experiment-design",
+        "ablation",
+        "benchmark"
+      ],
+      "metadata_basis": "official-acl-anthology",
+      "verified_on": "2026-12-26",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "ACL Anthology 核对 Findings 分卷、作者、DOI 和页码 30612–30651。核读摘要及正式 PDF 第 9 页的自动评分局限。具体发表日留空，未复现。",
+      "arxiv_id": "2507.08038"
+    },
+    {
+      "id": "liu-2026-science-of-science-agents",
+      "title": "AI Agents for the Science of Science: A Survey of Tasks, Architectures, Evaluations, and Challenges",
+      "short_name": "AI Agents for the Science of Science",
+      "authors": [
+        "Yixuan Liu",
+        "Yicheng Zhang"
+      ],
+      "year": 2026,
+      "venue": "Findings of ACL",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "track": "findings",
+      "publication_date": null,
+      "venue_note": "Findings of ACL 2026",
+      "url": "https://aclanthology.org/2026.findings-acl.1804/",
+      "venue_reference_url": "https://aclanthology.org/2026.findings-acl.1804/",
+      "doi": "10.18653/v1/2026.findings-acl.1804",
+      "summary_zh": "这篇综述把科研智能体的用途分成两类。一类模拟研究者如何引用、合作和形成社群，另一类调用工具协助处理科研数据。作者梳理了各类系统的评价方法和数据偏差。选择系统时，模拟行为应对照实际记录，工具输出则要能回查数据和操作步骤。综述本身不提供统一的性能对照。",
+      "tags": [
+        "survey",
+        "science-of-science",
+        "multi-agent"
+      ],
+      "metadata_basis": "official-acl-anthology",
+      "verified_on": "2026-12-26",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "ACL Anthology 核对 Findings 分卷、作者、DOI 和页码 36196–36211。核读摘要及正式 PDF 第 9 页的纳入范围。具体发表日留空，未复现。"
     }
   ],
   "incremental_updates": [
@@ -1493,6 +1589,15 @@
         "li-2026-reprorepo"
       ],
       "scope_zh": "新增两篇 EMNLP 主会研究，区分从方法说明重建结果与静态排查代码障碍。"
+    },
+    {
+      "checked_on": "2026-12-26",
+      "added_ids": [
+        "tang-2026-sciexplore",
+        "abramovich-2026-ablationbench",
+        "liu-2026-science-of-science-agents"
+      ],
+      "scope_zh": "新增三篇 Findings，涵盖科研检索、消融实验设计与科学学智能体综述。"
     }
   ]
 }
