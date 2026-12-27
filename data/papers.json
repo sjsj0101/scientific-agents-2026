@@ -1452,6 +1452,73 @@
       "verified_on": "2026-12-26",
       "evidence_level": "selected-full-text",
       "verification_note_zh": "ACL Anthology 核对 Findings 分卷、作者、DOI 和页码 36196–36211。核读摘要及正式 PDF 第 9 页的纳入范围。具体发表日留空，未复现。"
+    },
+    {
+      "id": "kim-2026-caris",
+      "title": "Agentic AI framework for hypothesis-to-report clinical research via indirect and secure data access",
+      "short_name": "CARIS",
+      "authors": [
+        "Taehun Kim",
+        "Hyeryun Park",
+        "Yushin Lee",
+        "Kyungsang Kim",
+        "Hyung-Chul Lee"
+      ],
+      "year": 2026,
+      "venue": "Scientific Reports",
+      "publication_type": "journal-research",
+      "publication_status": "published",
+      "publication_date": "2026-12-21",
+      "venue_note": "Scientific Reports",
+      "url": "https://www.nature.com/articles/s41598-026-84877-2",
+      "venue_reference_url": "https://www.nature.com/articles/s41598-026-84877-2",
+      "doi": "10.1038/s41598-026-84877-2",
+      "summary_zh": "CARIS 让研究者用自然语言反复修订研究计划，借助专用工具完成文献检索、数据分析、伦理审查材料和报告草拟。作者在若干临床预测任务上报告，重复运行时模型选择和预测表现较稳定，人工和模型也按清单核对了报告。清单覆盖度无法证明研究设计正确，草稿仍需人工核查，伦理材料也需正式审批。",
+      "tags": [
+        "research-workflow",
+        "clinical-research",
+        "human-oversight"
+      ],
+      "metadata_basis": "official-publisher-page",
+      "verified_on": "2026-12-27",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "核读期刊原页索引中的摘要、流程图说明及评价选段，作者和上线日期对照出版登记。未审计数据安全或复现实验。"
+    },
+    {
+      "id": "zhang-2026-automated-research-evaluation",
+      "title": "How Is Automated Research Evaluated? A Survey of Benchmarks and Evaluation Practices",
+      "short_name": "How Is Automated Research Evaluated?",
+      "authors": [
+        "Liulei Zhang",
+        "Dejing Zhou",
+        "Chuyue Huang",
+        "Guanhua Chen",
+        "Yutong Yao",
+        "Lidia S. Chao",
+        "Chi Man Vong",
+        "Derek F. Wong"
+      ],
+      "year": 2026,
+      "venue": "Findings of IJCNLP-AACL",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "publication_date": null,
+      "track": "findings",
+      "venue_note": "Findings of IJCNLP-AACL 2026",
+      "url": "https://aclanthology.org/2026.findings-aacl.148/",
+      "venue_reference_url": "https://aclanthology.org/2026.findings-aacl.148/",
+      "doi": "10.18653/2026.findings-aacl.148",
+      "arxiv_id": "2610.11877",
+      "summary_zh": "这篇综述按文献综合、构思、可执行流程、学术写作、同行评审和端到端研究梳理评价方法。作者指出，成品评分、过程核查和人工研究回答不同问题。比较系统时要同时看资源预算、尝试次数和结果挑选规则。综述侧重能核查评价证据的 AI 与机器学习工作流，其他学科的覆盖有限。",
+      "tags": [
+        "survey",
+        "evaluation",
+        "research-workflow"
+      ],
+      "metadata_basis": "official-acl-anthology",
+      "verified_on": "2026-12-27",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "ACL Anthology 核对 Findings 分卷、署名、DOI 与页码 2913–2951。核读摘要和 PDF 第 9 页局限，具体上线日留空。未复现。"
     }
   ],
   "incremental_updates": [
@@ -1598,6 +1665,14 @@
         "liu-2026-science-of-science-agents"
       ],
       "scope_zh": "新增三篇 Findings，涵盖科研检索、消融实验设计与科学学智能体综述。"
+    },
+    {
+      "checked_on": "2026-12-27",
+      "added_ids": [
+        "kim-2026-caris",
+        "zhang-2026-automated-research-evaluation"
+      ],
+      "scope_zh": "新增 CARIS 临床研究工作流和 IJCNLP-AACL Findings 的自动化科研评价综述。"
     }
   ]
 }

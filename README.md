@@ -2,7 +2,7 @@
 
 面向科研 agent 的精选文献综述，覆盖文献检索、假设生成、实验执行、复现和研究可信度。
 
-**收录 48 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-26 · 中文导读**
+**收录 50 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-27 · 中文导读**
 
 | 来源 | 条目数 |
 |---|---:|
@@ -28,10 +28,12 @@
 | Findings of ACL | 4 |
 | Communications AI & Computing | 1 |
 | Findings of EMNLP | 3 |
-| **合计** | **48** |
+| Scientific Reports | 1 |
+| Findings of IJCNLP-AACL | 1 |
+| **合计** | **50** |
 
 - 本页：完整中文综述、论文链接、能力边界与阅读顺序。
-- [结构化论文索引](data/papers.json)：48 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
+- [结构化论文索引](data/papers.json)：50 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
 - [维护说明](CONTRIBUTING.md)：收录标准、元数据含义及更新方式。
 - [更新记录](CHANGELOG.md)：快照版本与验证范围。
 
@@ -201,6 +203,14 @@
 [AI Agents for the Science of Science: A Survey of Tasks, Architectures, Evaluations, and Challenges](https://aclanthology.org/2026.findings-acl.1804/) 收录于 Findings of ACL 2026。这篇综述把科研智能体的用途分成两类。一类模拟研究者如何引用、合作和形成社群，另一类调用工具协助处理科研数据。作者梳理了各类系统的评价方法和数据偏差。选择系统时，模拟行为应对照实际记录，工具输出则要能回查数据和操作步骤。综述本身不提供统一的性能对照。 参见[综述范围](https://aclanthology.org/2026.findings-acl.1804.pdf#page=9)。
 
 本次核读摘要与所列正文选段，未独立复现。三篇均属于 Findings 分卷。
+
+### 怎样核查自动化科研工作流（2026-12-27 定向增补）
+
+[Agentic AI framework for hypothesis-to-report clinical research via indirect and secure data access](https://www.nature.com/articles/s41598-026-84877-2) 发表于 Scientific Reports（2026-12-21）。CARIS 让研究者用自然语言反复修订研究计划，借助专用工具完成文献检索、数据分析、伦理审查材料和报告草拟。作者在若干临床预测任务上报告，重复运行时模型选择和预测表现较稳定，人工和模型也按清单核对了报告。清单覆盖度无法证明研究设计正确，草稿仍需人工核查，伦理材料也需正式审批。
+
+[How Is Automated Research Evaluated? A Survey of Benchmarks and Evaluation Practices](https://aclanthology.org/2026.findings-aacl.148/) 收录于 Findings of IJCNLP-AACL 2026。这篇综述按文献综合、构思、可执行流程、学术写作、同行评审和端到端研究梳理评价方法。作者指出，成品评分、过程核查和人工研究回答不同问题。比较系统时要同时看资源预算、尝试次数和结果挑选规则。综述侧重能核查评价证据的 AI 与机器学习工作流，其他学科的覆盖有限。
+
+本次核读 CARIS 期刊索引的摘要与评价选段，以及综述摘要和[范围说明](https://aclanthology.org/2026.findings-aacl.148.pdf#page=9)。未独立复现。
 
 ## 研究趋势与阅读顺序
 

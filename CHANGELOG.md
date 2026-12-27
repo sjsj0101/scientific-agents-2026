@@ -1,5 +1,10 @@
 # 更新记录
 
+## 2026-12-27
+
+- 新增 Scientific Reports 的 CARIS 和 IJCNLP-AACL Findings 自动化科研评价综述，合计 50 篇。
+- EDITH 六项查询成功，零命中。两篇来自网络，核读摘要与部分正文，未复现。
+
 ## 2026-12-26
 
 - 新增 ACL Findings 的 SciExplore、科学学智能体综述和 EMNLP Findings 的 AblationBench，合计 48 篇。
