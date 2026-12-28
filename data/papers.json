@@ -1519,6 +1519,115 @@
       "verified_on": "2026-12-27",
       "evidence_level": "selected-full-text",
       "verification_note_zh": "ACL Anthology 核对 Findings 分卷、署名、DOI 与页码 2913–2951。核读摘要和 PDF 第 9 页局限，具体上线日留空。未复现。"
+    },
+    {
+      "id": "vasu-2026-harpa",
+      "title": "HARPA: A Testability-Driven, Literature-Grounded Framework for Research Ideation",
+      "short_name": "HARPA",
+      "authors": [
+        "Rosni Vasu",
+        "Peter Jansen",
+        "Pao Siangliulue",
+        "Cristina Sarasua",
+        "Abraham Bernstein",
+        "Peter Clark",
+        "Bhavana Dalvi Mishra"
+      ],
+      "year": 2026,
+      "venue": "IJCNLP-AACL",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "publication_date": null,
+      "track": "main",
+      "venue_note": "IJCNLP-AACL 2026 主会长文",
+      "url": "https://aclanthology.org/2026.aacl-long.215/",
+      "venue_reference_url": "https://aclanthology.org/2026.aacl-long.215/",
+      "doi": "10.18653/2026.aacl-long.215",
+      "summary_zh": "HARPA 从文献中的空白提出可检验的假设，并把已有实验反馈用于提案排序。作者报告，与对照系统相比，专家对文献依据的评价更好，交给指定执行系统后也有更多方案跑通。执行成功只能说明方案在该环境里可实施，假设是否成立仍待检验。",
+      "tags": [
+        "hypothesis-generation",
+        "research-ideation",
+        "evaluation"
+      ],
+      "metadata_basis": "official-acl-anthology",
+      "verified_on": "2026-12-28",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "ACL Anthology 核对IJCNLP-AACL 2026 主会长文、署名、DOI 和页码 4821–4880。核读正式摘要、引言和提案生成方法比较。未核定上线日，未复现。"
+    },
+    {
+      "id": "liang-2026-puzzles-paradigms",
+      "title": "Puzzles to Paradigms: A Survey of Human–Agent Collaboration in Scientific Innovation",
+      "short_name": "Puzzles to Paradigms",
+      "authors": [
+        "Zhenni Liang",
+        "Haoxuan Zhang",
+        "Haihua Chen",
+        "Ting Xiao",
+        "Junhua Ding",
+        "Yang Zhang"
+      ],
+      "year": 2026,
+      "venue": "Findings of EMNLP",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "publication_date": null,
+      "track": "findings",
+      "venue_note": "Findings of EMNLP 2026",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1645/",
+      "venue_reference_url": "https://aclanthology.org/2026.findings-emnlp.1645/",
+      "doi": "10.18653/2026.findings-emnlp.1645",
+      "summary_zh": "这篇综述按科学任务的性质梳理人与智能体的分工。在已有共识的任务中，可以检查流程能否重复。在解释尚有争议的任务中，还要追踪证据，记录谁决定放弃哪个解释。作者提出的分类可用于设计检查项，各类失误的发生率仍需独立测量。",
+      "tags": [
+        "survey",
+        "human-agent-collaboration",
+        "evaluation"
+      ],
+      "metadata_basis": "official-acl-anthology",
+      "verified_on": "2026-12-28",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "ACL Anthology 核对Findings of EMNLP 2026、署名、DOI 和页码 35017–35041。核读正式摘要、引言和协作框架选段。未核定上线日，未复现。"
+    },
+    {
+      "id": "huynh-2026-repuragent",
+      "title": "Human-supervised agentic AI for hypothesis generation and experimental assistance in drug repurposing",
+      "short_name": "RepurAgent",
+      "authors": [
+        "Dinh Long Huynh",
+        "Elin Asp",
+        "Flavio Ballante",
+        "Jordi Carreras Puigvert",
+        "Alisa DeGrave",
+        "Reagon Karki",
+        "Kristen Nader",
+        "Päivi Östling",
+        "Bishab Pokharel",
+        "Jonne Rietdijk",
+        "Lars Schlotawa",
+        "Lina Schmidt",
+        "Srijit Seal",
+        "Brinton Seashore-Ludlow",
+        "Tero Aittokallio",
+        "Ola Spjuth"
+      ],
+      "year": 2026,
+      "venue": "npj Digital Medicine",
+      "publication_type": "journal-research",
+      "publication_status": "accepted",
+      "publication_date": "2026-12-23",
+      "venue_note": "npj Digital Medicine 同行评审后提前公开的接收稿",
+      "url": "https://www.nature.com/articles/s41746-026-03749-1",
+      "venue_reference_url": "https://www.nature.com/articles/s41746-026-03749-1",
+      "doi": null,
+      "summary_zh": "RepurAgent 研究科研人员如何监督药物再利用项目中的假设生成与研究辅助。研究者参与修订并批准计划。作者通过专家判断和回顾性案例评价候选建议，证据限于所测研究任务，不能据此推断临床疗效或无人监督的可靠性。",
+      "tags": [
+        "human-in-the-loop",
+        "hypothesis-generation",
+        "evaluation"
+      ],
+      "metadata_basis": "official-publisher-page",
+      "verified_on": "2026-12-28",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "期刊原页索引列出作者、文章类型、接收稿声明及提前公开日期。核读摘要和图注选段，期刊页直连受限，DOI 字符串和最终排印版待核，未复现。"
     }
   ],
   "incremental_updates": [
@@ -1673,6 +1782,15 @@
         "zhang-2026-automated-research-evaluation"
       ],
       "scope_zh": "新增 CARIS 临床研究工作流和 IJCNLP-AACL Findings 的自动化科研评价综述。"
+    },
+    {
+      "checked_on": "2026-12-28",
+      "added_ids": [
+        "vasu-2026-harpa",
+        "liang-2026-puzzles-paradigms",
+        "huynh-2026-repuragent"
+      ],
+      "scope_zh": "新增 HARPA、人与智能体协作综述和 RepurAgent 提前公开接收稿。"
     }
   ]
 }

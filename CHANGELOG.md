@@ -1,5 +1,10 @@
 # 更新记录
 
+## 2026-12-28
+
+- 新增 HARPA、人机协作综述和 RepurAgent 接收稿，合计 53 篇。
+- EDITH 七项查询均成功，零命中。三篇来自网络，核读摘要与部分正文或图注，未复现。
+
 ## 2026-12-27
 
 - 新增 Scientific Reports 的 CARIS 和 IJCNLP-AACL Findings 自动化科研评价综述，合计 50 篇。

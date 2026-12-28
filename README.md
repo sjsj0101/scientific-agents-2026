@@ -2,7 +2,7 @@
 
 面向科研 agent 的精选文献综述，覆盖文献检索、假设生成、实验执行、复现和研究可信度。
 
-**收录 50 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-27 · 中文导读**
+**收录 53 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-28 · 中文导读**
 
 | 来源 | 条目数 |
 |---|---:|
@@ -24,16 +24,17 @@
 | Nature Medicine | 1 |
 | Science 主刊研究 | 1 |
 | EMNLP | 6 |
-| IJCNLP-AACL | 1 |
+| IJCNLP-AACL | 2 |
 | Findings of ACL | 4 |
 | Communications AI & Computing | 1 |
-| Findings of EMNLP | 3 |
+| Findings of EMNLP | 4 |
 | Scientific Reports | 1 |
 | Findings of IJCNLP-AACL | 1 |
-| **合计** | **50** |
+| npj Digital Medicine | 1 |
+| **合计** | **53** |
 
 - 本页：完整中文综述、论文链接、能力边界与阅读顺序。
-- [结构化论文索引](data/papers.json)：50 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
+- [结构化论文索引](data/papers.json)：53 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
 - [维护说明](CONTRIBUTING.md)：收录标准、元数据含义及更新方式。
 - [更新记录](CHANGELOG.md)：快照版本与验证范围。
 
@@ -211,6 +212,16 @@
 [How Is Automated Research Evaluated? A Survey of Benchmarks and Evaluation Practices](https://aclanthology.org/2026.findings-aacl.148/) 收录于 Findings of IJCNLP-AACL 2026。这篇综述按文献综合、构思、可执行流程、学术写作、同行评审和端到端研究梳理评价方法。作者指出，成品评分、过程核查和人工研究回答不同问题。比较系统时要同时看资源预算、尝试次数和结果挑选规则。综述侧重能核查评价证据的 AI 与机器学习工作流，其他学科的覆盖有限。
 
 本次核读 CARIS 期刊索引的摘要与评价选段，以及综述摘要和[范围说明](https://aclanthology.org/2026.findings-aacl.148.pdf#page=9)。未独立复现。
+
+### 谁提出假设，谁判断证据（2026-12-28 定向增补）
+
+[HARPA: A Testability-Driven, Literature-Grounded Framework for Research Ideation](https://aclanthology.org/2026.aacl-long.215/)（IJCNLP-AACL 2026 主会长文）。HARPA 从文献中的空白提出可检验的假设，并把已有实验反馈用于提案排序。作者报告，与对照系统相比，专家对文献依据的评价更好，交给指定执行系统后也有更多方案跑通。执行成功只能说明方案在该环境里可实施，假设是否成立仍待检验。
+
+[Puzzles to Paradigms: A Survey of Human–Agent Collaboration in Scientific Innovation](https://aclanthology.org/2026.findings-emnlp.1645/)（Findings of EMNLP 2026）。这篇综述按科学任务的性质梳理人与智能体的分工。在已有共识的任务中，可以检查流程能否重复。在解释尚有争议的任务中，还要追踪证据，记录谁决定放弃哪个解释。作者提出的分类可用于设计检查项，各类失误的发生率仍需独立测量。
+
+[Human-supervised agentic AI for hypothesis generation and experimental assistance in drug repurposing](https://www.nature.com/articles/s41746-026-03749-1)（npj Digital Medicine 同行评审后提前公开的接收稿）。RepurAgent 研究科研人员如何监督药物再利用项目中的假设生成与研究辅助。研究者参与修订并批准计划。作者通过专家判断和回顾性案例评价候选建议，证据限于所测研究任务，不能据此推断临床疗效或无人监督的可靠性。
+
+两篇会议论文核读了正式摘要和正文开篇。RepurAgent 于 2026 年 12 月 23 日提前公开，核读期刊索引中的版本声明、摘要与图注，最终排印版待核。未独立复现。
 
 ## 研究趋势与阅读顺序
 
