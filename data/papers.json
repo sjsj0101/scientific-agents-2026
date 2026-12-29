@@ -262,15 +262,30 @@
       "venue": "ICML",
       "publication_type": "conference-paper",
       "publication_date": null,
-      "venue_note": "ICML 2026",
-      "url": "https://arxiv.org/abs/2601.14525",
-      "venue_reference_url": "https://icml.cc/Downloads/2026",
-      "summary_zh": "自动实现想法并运行 GPU 实验，以执行结果指导演化搜索或强化学习。在所测环境中，演化搜索有效，强化学习则出现模式坍缩。适合研究如何用真实结果训练和改进 ideation。",
+      "venue_note": "ICML 2026 主会",
+      "url": "https://proceedings.mlr.press/v306/si26b.html",
+      "venue_reference_url": "https://proceedings.mlr.press/v306/si26b.html",
+      "summary_zh": "作者让智能体实现研究想法并运行训练实验，用实测结果筛选下一轮方案。在所测试的语言模型训练任务中，演化搜索找到可改进基线的方法。结果依赖可运行的实验环境和计算预算。",
       "tags": [
         "execution",
         "ideation"
       ],
-      "metadata_basis": "source_review_2026-09-17"
+      "metadata_basis": "official-pmlr-proceedings",
+      "authors": [
+        "Chenglei Si",
+        "Zitong Yang",
+        "Yejin Choi",
+        "Emmanuel Candes",
+        "Diyi Yang",
+        "Tatsunori Hashimoto"
+      ],
+      "publication_status": "published",
+      "track": "main",
+      "verified_on": "2026-12-29",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "核对 PMLR 306 第 113013–113053 页的书目、摘要和正式论文首页，会议年份已确认，具体上线日留空。未复现。",
+      "source_review_url": "https://arxiv.org/abs/2601.14525",
+      "arxiv_id": "2601.14525"
     },
     {
       "id": "mars",
@@ -280,16 +295,31 @@
       "venue": "ICML",
       "publication_type": "conference-paper",
       "publication_date": null,
-      "venue_note": "ICML 2026",
-      "url": "https://arxiv.org/abs/2602.02660",
-      "venue_reference_url": "https://icml.cc/Downloads/2026",
-      "summary_zh": "结合考虑成本的树搜索、模块化代码实现和比较式反思记忆，在 MLE-Bench 上评估。适合研究实验成本控制及不同搜索分支之间的经验迁移。",
+      "venue_note": "ICML 2026 主会",
+      "url": "https://proceedings.mlr.press/v306/chen26r.html",
+      "venue_reference_url": "https://proceedings.mlr.press/v306/chen26r.html",
+      "summary_zh": "MARS 把机器学习实验拆成模块，结合预算约束下的树搜索和执行后的反思安排试验。作者在 MLE-Bench 上报告了有竞争力的结果，比较时需要对齐执行成本和尝试次数。",
       "tags": [
         "search",
         "cost",
         "research-memory"
       ],
-      "metadata_basis": "source_review_2026-09-17"
+      "metadata_basis": "official-pmlr-proceedings",
+      "authors": [
+        "Jiefeng Chen",
+        "Bhavana Dalvi Mishra",
+        "Jaehyun Nam",
+        "Rui Meng",
+        "Tomas Pfister",
+        "Jinsung Yoon"
+      ],
+      "publication_status": "published",
+      "track": "main",
+      "verified_on": "2026-12-29",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "核对 PMLR 306 第 13910–13962 页的书目、摘要和正式论文首页，会议年份已确认，具体上线日留空。未复现。",
+      "source_review_url": "https://arxiv.org/abs/2602.02660",
+      "arxiv_id": "2602.02660"
     },
     {
       "id": "scinet",
@@ -299,51 +329,120 @@
       "venue": "ICML",
       "publication_type": "conference-paper",
       "publication_date": null,
-      "venue_note": "ICML 2026",
-      "url": "https://arxiv.org/abs/2601.03260",
-      "venue_reference_url": "https://icml.cc/Downloads/2026",
-      "summary_zh": "评估 agent 能否理解论文之间的支持、批评、知识组合和技术发展关系。包含 8,940 个任务，强调文献检索不能只匹配关键词或语义相似度。",
+      "venue_note": "ICML 2026 主会",
+      "url": "https://proceedings.mlr.press/v306/shao26h.html",
+      "venue_reference_url": "https://proceedings.mlr.press/v306/shao26h.html",
+      "summary_zh": "SciNet 评估检索智能体能否找到相互印证或冲突的论文，并追踪研究方法的来龙去脉。它把文献关系纳入评价，能否正确判断原始证据仍需另查。",
       "tags": [
         "literature-retrieval",
         "evaluation"
       ],
-      "metadata_basis": "source_review_2026-09-17"
+      "metadata_basis": "official-pmlr-proceedings",
+      "authors": [
+        "Chenyang Shao",
+        "Fengli Xu",
+        "Yong Li"
+      ],
+      "publication_status": "published",
+      "track": "main",
+      "verified_on": "2026-12-29",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "核对 PMLR 306 第 110296–110313 页的书目、摘要和正式论文首页，会议年份已确认，具体上线日留空。未复现。",
+      "source_review_url": "https://arxiv.org/abs/2601.03260",
+      "arxiv_id": "2601.03260"
     },
     {
       "id": "sciagentgym",
-      "title": "SciAgentGym",
+      "title": "SciAgentGym: Benchmarking Multi-Step Scientific Tool-Use in LLM Agents",
       "short_name": "SciAgentGym",
       "year": 2026,
       "venue": "ICML",
       "publication_type": "conference-paper",
       "publication_date": null,
-      "venue_note": "ICML 2026",
-      "url": "https://arxiv.org/abs/2602.12984",
-      "venue_reference_url": "https://icml.cc/Downloads/2026",
-      "summary_zh": "提供 1,780 个科学工具与分层任务，并通过工具依赖关系合成训练轨迹。重点是多步骤科学工具调用能力及其训练方法。",
+      "venue_note": "ICML 2026 主会",
+      "url": "https://proceedings.mlr.press/v306/shen26aa.html",
+      "venue_reference_url": "https://proceedings.mlr.press/v306/shen26aa.html",
+      "summary_zh": "SciAgentGym 用分层任务检验科研智能体能否连续调用多种工具。作者依据工具之间的依赖关系合成训练轨迹。完成设定任务只能说明特定环境中的工具使用能力。",
       "tags": [
         "tool-use",
         "evaluation"
       ],
-      "metadata_basis": "source_review_2026-09-17"
+      "metadata_basis": "official-pmlr-proceedings",
+      "authors": [
+        "Yujiong Shen",
+        "Yajie Yang",
+        "Zhiheng Xi",
+        "Binze Hu",
+        "Huayu Sha",
+        "Qiyuan Peng",
+        "Jiazheng Zhang",
+        "Junlin Shang",
+        "Jixuan Huang",
+        "Yutao Fan",
+        "Jingqi Tong",
+        "Ming Zhang",
+        "Shihan Dou",
+        "Zhenfei Yin",
+        "Xingjun Ma",
+        "Lei Bai",
+        "Tao Gui",
+        "Qi Zhang",
+        "Xuanjing Huang",
+        "Yu-Gang Jiang"
+      ],
+      "publication_status": "published",
+      "track": "main",
+      "verified_on": "2026-12-29",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "核对 PMLR 306 第 111430–111454 页的书目、摘要和正式论文首页，会议年份已确认，具体上线日留空。未复现。",
+      "source_review_url": "https://arxiv.org/abs/2602.12984",
+      "arxiv_id": "2602.12984"
     },
     {
       "id": "causcibench",
-      "title": "CauSciBench",
+      "title": "CauSciBench: Can LLMs Automate Causal Inference in Real-World Scientific Research?",
       "short_name": "CauSciBench",
       "year": 2026,
       "venue": "ICML",
       "publication_type": "conference-paper",
       "publication_date": null,
-      "venue_note": "ICML 2026",
-      "url": "https://github.com/causalNLP/CauSciBench",
-      "venue_reference_url": "https://icml.cc/Downloads/2026",
-      "summary_zh": "评估从问题理解、变量选择、因果方法选择，到代码执行和统计解释的完整流程。对社会科学、经济学及实证研究 agent尤其相关。",
+      "venue_note": "ICML 2026 主会",
+      "url": "https://proceedings.mlr.press/v306/acharya26a.html",
+      "venue_reference_url": "https://proceedings.mlr.press/v306/acharya26a.html",
+      "summary_zh": "CauSciBench 检验从选择变量和因果方法，到估计效应与解释结果的完整流程。作者发现，真实数据上的表现较弱，选择合适的因果方法尤其困难。代码能运行仍需配合研究设计审查。",
       "tags": [
         "causal-inference",
         "evaluation"
       ],
-      "metadata_basis": "source_review_2026-09-17"
+      "metadata_basis": "official-pmlr-proceedings",
+      "authors": [
+        "Sawal Acharya",
+        "Terry Jingchen Zhang",
+        "Andrew Kim",
+        "Rahul Babu Shrestha",
+        "Xianlin Sun",
+        "Pepijn Cobben",
+        "Maximilian Mordig",
+        "Jacob T. Emmerson",
+        "Anahita Haghighat",
+        "Furkan Danisman",
+        "Yuen Chen",
+        "Clijo Jose",
+        "Andrei Ioan Muresanu",
+        "Justin Cui",
+        "Jiarui Liu",
+        "Yahang Qi",
+        "Punya Syon Pandey",
+        "Yinya Huang",
+        "Bernhard Schölkopf",
+        "Zhijing Jin"
+      ],
+      "publication_status": "published",
+      "track": "main",
+      "verified_on": "2026-12-29",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "核对 PMLR 306 第 332–384 页的书目、摘要和正式论文首页，会议年份已确认，具体上线日留空。未复现。",
+      "source_review_url": "https://github.com/causalNLP/CauSciBench"
     },
     {
       "id": "badscientist",
@@ -1628,6 +1727,37 @@
       "verified_on": "2026-12-28",
       "evidence_level": "selected-full-text",
       "verification_note_zh": "期刊原页索引列出作者、文章类型、接收稿声明及提前公开日期。核读摘要和图注选段，期刊页直连受限，DOI 字符串和最终排印版待核，未复现。"
+    },
+    {
+      "id": "wahl-2026-modelsmc",
+      "title": "A Probabilistic Framework for LLM-Based Model Discovery",
+      "short_name": "ModelSMC",
+      "authors": [
+        "Stefan Wahl",
+        "Raphaela Schenk",
+        "Ali Farnoud",
+        "Jakob H. Macke",
+        "Daniel Gedon"
+      ],
+      "year": 2026,
+      "venue": "ICML",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "publication_date": null,
+      "track": "main",
+      "venue_note": "ICML 2026 主会",
+      "url": "https://proceedings.mlr.press/v306/wahl26a.html",
+      "venue_reference_url": "https://proceedings.mlr.press/v306/wahl26a.html",
+      "summary_zh": "ModelSMC 让语言模型提出和修改多个候选机制模型，再根据它们解释观测数据的能力调整权重。作者报告，在所测科学系统中，候选模型的预测与观测更吻合。不同机制也可能产生相似的观测，仍需独立验证。",
+      "tags": [
+        "model-discovery",
+        "hypothesis-generation",
+        "research-workflow"
+      ],
+      "metadata_basis": "official-pmlr-proceedings",
+      "verified_on": "2026-12-29",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "核对 PMLR 306 第 124224–124278 页的书目、摘要和正式论文首页，会议年份已确认，具体上线日留空。未复现。"
     }
   ],
   "incremental_updates": [
@@ -1791,6 +1921,20 @@
         "huynh-2026-repuragent"
       ],
       "scope_zh": "新增 HARPA、人与智能体协作综述和 RepurAgent 提前公开接收稿。"
+    },
+    {
+      "checked_on": "2026-12-29",
+      "added_ids": [
+        "wahl-2026-modelsmc"
+      ],
+      "scope_zh": "新增 ModelSMC。原五条 ICML 索引按 PMLR 正式论文集补全作者、标题与链接，保留原标识。",
+      "updated_ids": [
+        "execution-grounded-research",
+        "mars",
+        "scinet",
+        "sciagentgym",
+        "causcibench"
+      ]
     }
   ]
 }

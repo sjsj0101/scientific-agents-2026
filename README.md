@@ -2,7 +2,7 @@
 
 面向科研 agent 的精选文献综述，覆盖文献检索、假设生成、实验执行、复现和研究可信度。
 
-**收录 53 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-28 · 中文导读**
+**收录 54 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-29 · 中文导读**
 
 | 来源 | 条目数 |
 |---|---:|
@@ -16,7 +16,7 @@
 | Nature Reviews Methods Primers（Primer） | 1 |
 | Science 观点文章 | 1 |
 | ICLR 2026 | 6 |
-| ICML 2026 | 5 |
+| ICML 2026 | 6 |
 | ACL 2026 | 1 |
 | IJCAI 2026 | 1 |
 | Nature Methods（Ai bytes导读） | 1 |
@@ -31,10 +31,10 @@
 | Scientific Reports | 1 |
 | Findings of IJCNLP-AACL | 1 |
 | npj Digital Medicine | 1 |
-| **合计** | **53** |
+| **合计** | **54** |
 
 - 本页：完整中文综述、论文链接、能力边界与阅读顺序。
-- [结构化论文索引](data/papers.json)：53 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
+- [结构化论文索引](data/papers.json)：54 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
 - [维护说明](CONTRIBUTING.md)：收录标准、元数据含义及更新方式。
 - [更新记录](CHANGELOG.md)：快照版本与验证范围。
 
@@ -137,11 +137,11 @@
 | **[ScienceBoard](https://iclr.cc/virtual/2026/poster/10008621)** | ICLR 2026 | 提供包含专业软件的真实科研工作环境和 169 个任务。论文受测模型总体成功率约 15%，揭示**跨软件、多模态、多步骤执行**的困难。 |
 | **[From Reproduction to Replication: Evaluating Research Agents with Progressive Code Masking](https://iclr.cc/virtual/2026/poster/10007273)** | ICLR 2026 | 提出 AutoExperiment，逐步遮蔽论文代码，测试从运行现成代码到重新实现实验的能力。缺失代码越多，表现下降越快；适合研究**复现能力如何分级测量**。 |
 | **[The Ideation-Execution Gap](https://iclr.cc/virtual/2026/poster/10010564)** | ICLR 2026 | 招募 43 位专家，每人投入超过 100 小时执行随机分配的人类或 LLM 想法。LLM 想法在执行后的评价下降更明显，说明**想法看起来新颖，未必带来更好的研究结果**。 |
-| **[Towards Execution-Grounded Automated AI Research](https://arxiv.org/abs/2601.14525)** | ICML 2026 | 自动实现想法并运行 GPU 实验，以执行结果指导演化搜索或强化学习。在所测环境中，演化搜索有效，强化学习则出现模式坍缩。适合研究**如何用真实结果训练和改进 ideation**。 |
-| **[MARS: Modular Agent with Reflective Search for Automated AI Research](https://arxiv.org/abs/2602.02660)** | ICML 2026 | 结合考虑成本的树搜索、模块化代码实现和比较式反思记忆，在 MLE-Bench 上评估。适合研究**实验成本控制及不同搜索分支之间的经验迁移**。 |
-| **[SciNet: Evaluating AI Agents in Relation-Aware Scientific Literature Retrieval](https://arxiv.org/abs/2601.03260)** | ICML 2026 | 评估 agent 能否理解论文之间的支持、批评、知识组合和技术发展关系。包含 8,940 个任务，强调**文献检索不能只匹配关键词或语义相似度**。 |
-| **[SciAgentGym](https://arxiv.org/abs/2602.12984)** | ICML 2026 | 提供 1,780 个科学工具与分层任务，并通过工具依赖关系合成训练轨迹。重点是**多步骤科学工具调用能力及其训练方法**。 |
-| **[CauSciBench](https://github.com/causalNLP/CauSciBench)** | ICML 2026 | 评估从问题理解、变量选择、因果方法选择，到代码执行和统计解释的完整流程。对**社会科学、经济学及实证研究 agent**尤其相关。 |
+| **[Towards Execution-Grounded Automated AI Research](https://proceedings.mlr.press/v306/si26b.html)** | ICML 2026 | 作者让智能体实现研究想法并运行训练实验，用实测结果筛选下一轮方案。在所测试的语言模型训练任务中，演化搜索找到可改进基线的方法。结果依赖可运行的实验环境和计算预算。 |
+| **[MARS: Modular Agent with Reflective Search for Automated AI Research](https://proceedings.mlr.press/v306/chen26r.html)** | ICML 2026 | MARS 把机器学习实验拆成模块，结合预算约束下的树搜索和执行后的反思安排试验。作者在 MLE-Bench 上报告了有竞争力的结果，比较时需要对齐执行成本和尝试次数。 |
+| **[SciNet: Evaluating AI Agents in Relation-Aware Scientific Literature Retrieval](https://proceedings.mlr.press/v306/shao26h.html)** | ICML 2026 | SciNet 评估检索智能体能否找到相互印证或冲突的论文，并追踪研究方法的来龙去脉。它把文献关系纳入评价，能否正确判断原始证据仍需另查。 |
+| **[SciAgentGym: Benchmarking Multi-Step Scientific Tool-Use in LLM Agents](https://proceedings.mlr.press/v306/shen26aa.html)** | ICML 2026 | SciAgentGym 用分层任务检验科研智能体能否连续调用多种工具。作者依据工具之间的依赖关系合成训练轨迹。完成设定任务只能说明特定环境中的工具使用能力。 |
+| **[CauSciBench: Can LLMs Automate Causal Inference in Real-World Scientific Research?](https://proceedings.mlr.press/v306/acharya26a.html)** | ICML 2026 | CauSciBench 检验从选择变量和因果方法，到估计效应与解释结果的完整流程。作者发现，真实数据上的表现较弱，选择合适的因果方法尤其困难。代码能运行仍需配合研究设计审查。 |
 | **[BadScientist: Can a Research Agent Write Convincing but Unsound Papers that Fool LLM Reviewers?](https://aclanthology.org/2026.acl-long.1134/)** | ACL 2026 主会 | 在受测自动评审设置中，虚构论文可获得很高的接受评分。揭示**自动评审分数不能代替实验真实性和证据核查**；这里的“接受”不是真实会议录用。 |
 | **[ResearchEnvBench](https://arxiv.org/abs/2603.06739)** | IJCAI 2026 | 专门测试 agent 能否为研究代码搭建可运行环境，暴露依赖解析和版本耦合问题。补上科研复现中常被忽略的**环境准备能力**。 |
 
@@ -222,6 +222,12 @@
 [Human-supervised agentic AI for hypothesis generation and experimental assistance in drug repurposing](https://www.nature.com/articles/s41746-026-03749-1)（npj Digital Medicine 同行评审后提前公开的接收稿）。RepurAgent 研究科研人员如何监督药物再利用项目中的假设生成与研究辅助。研究者参与修订并批准计划。作者通过专家判断和回顾性案例评价候选建议，证据限于所测研究任务，不能据此推断临床疗效或无人监督的可靠性。
 
 两篇会议论文核读了正式摘要和正文开篇。RepurAgent 于 2026 年 12 月 23 日提前公开，核读期刊索引中的版本声明、摘要与图注，最终排印版待核。未独立复现。
+
+### 如何在多个机制模型中选择（2026-12-29 定向增补）
+
+[A Probabilistic Framework for LLM-Based Model Discovery](https://proceedings.mlr.press/v306/wahl26a.html)（ICML 2026 主会）。ModelSMC 让语言模型提出和修改多个候选机制模型，再根据它们解释观测数据的能力调整权重。作者报告，在所测科学系统中，候选模型的预测与观测更吻合。不同机制也可能产生相似的观测，仍需独立验证。
+
+本轮按 PMLR 第 306 卷核对全部六条 ICML 书目，核读摘要与论文首页，未独立复现。
 
 ## 研究趋势与阅读顺序
 
