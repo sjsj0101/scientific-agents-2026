@@ -1758,6 +1758,173 @@
       "verified_on": "2026-12-29",
       "evidence_level": "selected-full-text",
       "verification_note_zh": "核对 PMLR 306 第 124224–124278 页的书目、摘要和正式论文首页，会议年份已确认，具体上线日留空。未复现。"
+    },
+    {
+      "id": "pu-2026-pievo",
+      "title": "Principle-Evolvable Scientific Discovery via Uncertainty Minimization",
+      "short_name": "PiEvo",
+      "authors": [
+        "Yingming Pu",
+        "Tao Lin",
+        "Hongyu Chen"
+      ],
+      "year": 2026,
+      "venue": "ICML",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "publication_date": null,
+      "track": "main",
+      "venue_note": "ICML 2026 主会",
+      "url": "https://proceedings.mlr.press/v306/pu26a.html",
+      "venue_reference_url": "https://proceedings.mlr.press/v306/pu26a.html",
+      "summary_zh": "PiEvo 让智能体在已有原理下选择值得验证的假设。遇到现有原理难以解释的观测时，它还会扩充原理集合。作者在基准任务中报告找到了质量更高的解，搜索效率也有所改善，新加入的原理仍需独立检验。",
+      "tags": [
+        "hypothesis-generation",
+        "scientific-discovery"
+      ],
+      "metadata_basis": "official-pmlr-proceedings",
+      "verified_on": "2026-12-30",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "核对 PMLR 306 第 99931–99964 页的书目、摘要和正式论文首页，会议年份已确认，具体上线日留空。未复现。"
+    },
+    {
+      "id": "wang-2026-fire-bench",
+      "title": "FIRE-Bench: Evaluating AI Agents on the Rediscovery of Scientific Insights",
+      "short_name": "FIRE-Bench",
+      "authors": [
+        "Zhen Wang",
+        "Fan Bai",
+        "Zhongyan Luo",
+        "Jinyan Su",
+        "Kaiser Sun",
+        "Xinle Yu",
+        "Jieyuan Liu",
+        "Kun Zhou",
+        "Claire Cardie",
+        "Mark Dredze",
+        "Zhiting Hu",
+        "Eric P. Xing"
+      ],
+      "year": 2026,
+      "venue": "ICML",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "publication_date": null,
+      "track": "main",
+      "venue_note": "ICML 2026 主会",
+      "url": "https://proceedings.mlr.press/v306/wang26d.html",
+      "venue_reference_url": "https://proceedings.mlr.press/v306/wang26d.html",
+      "summary_zh": "FIRE-Bench 只给出已有机器学习研究的问题，让智能体设计并执行实验，再将结论与原研究的发现对照。作者观察到同一任务多次运行的结果差异较大。找回已有发现的能力与提出新发现的能力仍需分别评估。",
+      "tags": [
+        "research-workflow",
+        "evaluation",
+        "reproducibility"
+      ],
+      "metadata_basis": "official-pmlr-proceedings",
+      "verified_on": "2026-12-30",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "核对 PMLR 306 第 124896–124929 页的书目、摘要和正式论文首页，会议年份已确认，具体上线日留空。未复现。"
+    },
+    {
+      "id": "wang-2026-evodiverse",
+      "title": "Towards Diverse Scientific Hypothesis Search with Large Language Models",
+      "short_name": "EvoDiverse",
+      "authors": [
+        "Haorui Wang",
+        "Parshin Shojaee",
+        "Kazem Meidani",
+        "Kunyang Sun",
+        "José Miguel Hernández-Lobato",
+        "Teresa Head-Gordon",
+        "Jiajun He",
+        "Chandan K. Reddy",
+        "Chao Zhang",
+        "Yuanqi Du"
+      ],
+      "year": 2026,
+      "venue": "ICML",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "publication_date": null,
+      "track": "main",
+      "venue_note": "ICML 2026 主会",
+      "url": "https://proceedings.mlr.press/v306/wang26gx.html",
+      "venue_reference_url": "https://proceedings.mlr.press/v306/wang26gx.html",
+      "summary_zh": "EvoDiverse 在不同搜索强度下并行生成候选假设，并允许搜索过程交换候选。作者在分子、方程和算法发现任务中报告，同样的验证预算下，候选质量和多样性都有提高。多样性取决于评价方式，候选仍须逐一验证。",
+      "tags": [
+        "hypothesis-generation",
+        "scientific-discovery"
+      ],
+      "metadata_basis": "official-pmlr-proceedings",
+      "verified_on": "2026-12-30",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "核对 PMLR 306 第 129851–129891 页的书目、摘要和正式论文首页，会议年份已确认，具体上线日留空。未复现。"
+    },
+    {
+      "id": "behzadifar-2026-decaevolve",
+      "title": "DecAEvolve: Decompose, Adapt, and Evolve for Effective LLM-based Scientific Equation Discovery",
+      "short_name": "DecAEvolve",
+      "authors": [
+        "Pouya Behzadifar",
+        "Parshin Shojaee",
+        "Sanchit Kabra",
+        "Kazem Meidani",
+        "Chandan K. Reddy"
+      ],
+      "year": 2026,
+      "venue": "ICML",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "publication_date": null,
+      "track": "main",
+      "venue_note": "ICML 2026 主会",
+      "url": "https://proceedings.mlr.press/v306/behzadifar26a.html",
+      "venue_reference_url": "https://proceedings.mlr.press/v306/behzadifar26a.html",
+      "summary_zh": "DecAEvolve 把候选方程拆成符号项，让模型根据各项反馈调整下一轮方程生成。作者报告在所测科学基准上，搜索效率和方程拟合精度有所改善。观测范围以外的预测和机制解释仍需检验。",
+      "tags": [
+        "equation-discovery",
+        "hypothesis-generation"
+      ],
+      "metadata_basis": "official-pmlr-proceedings",
+      "verified_on": "2026-12-30",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "核对 PMLR 306 第 7391–7411 页的书目、摘要和正式论文首页，会议年份已确认，具体上线日留空。未复现。"
+    },
+    {
+      "id": "gao-2026-tooluniverse",
+      "title": "ToolUniverse: an open platform for democratizing AI scientists",
+      "short_name": "ToolUniverse",
+      "authors": [
+        "Shanghua Gao",
+        "Richard Zhu",
+        "Pengwei Sui",
+        "Zhenglun Kong",
+        "Sufian Aldogom",
+        "Yepeng Huang",
+        "Ayush Noori",
+        "Reza Munaf Abdulrasul Velji Shamji",
+        "Krishna Parvataneni",
+        "Theodoros Tsiligkaridis",
+        "Marinka Zitnik"
+      ],
+      "year": 2026,
+      "venue": "Nature Methods",
+      "publication_type": "correspondence",
+      "publication_status": "published",
+      "publication_date": "2026-12-07",
+      "url": "https://www.nature.com/articles/s41592-026-03412-3",
+      "venue_reference_url": "https://www.nature.com/articles/s41592-026-03412-3",
+      "doi": "10.1038/s41592-026-03412-3",
+      "summary_zh": "这篇通信介绍了一个供科研智能体查找和调用工具的平台。作者用统一的描述记录工具用途、输入和输出，便于比较不同模型在相同工具条件下的表现。工具条目数按目录名称统计，多个条目可能依赖同一服务。文中报告的任务表现还取决于所用模型和工具可用性。",
+      "tags": [
+        "tool-use",
+        "research-workflow",
+        "infrastructure"
+      ],
+      "metadata_basis": "official-publisher-page",
+      "verified_on": "2026-12-30",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "Nature Methods 标注为 Correspondence，已核对作者、上线日期和 DOI。核读正文有关平台范围、计数方式的段落与图 1 说明，未独立核验补充实验或复现结果。"
     }
   ],
   "incremental_updates": [
@@ -1935,6 +2102,17 @@
         "sciagentgym",
         "causcibench"
       ]
+    },
+    {
+      "checked_on": "2026-12-30",
+      "added_ids": [
+        "pu-2026-pievo",
+        "wang-2026-fire-bench",
+        "wang-2026-evodiverse",
+        "behzadifar-2026-decaevolve",
+        "gao-2026-tooluniverse"
+      ],
+      "scope_zh": "新增四篇 ICML 主会论文和一篇 Nature Methods 通信，涵盖假设搜索、方程发现、复现评价与工具平台。"
     }
   ]
 }

@@ -1,5 +1,10 @@
 # 更新记录
 
+## 2026-12-30
+
+- 新增 ICML 主会论文 PiEvo、FIRE-Bench、EvoDiverse 和 DecAEvolve，另收 Nature Methods 通信 ToolUniverse，合计 59 篇。
+- EDITH 七项查询均成功，零命中。核读会议论文摘要和首页、期刊正文选段与图注，未复现。
+
 ## 2026-12-29
 
 - 新增 ICML 主会论文 ModelSMC，合计 54 篇。五条原有 ICML 记录补齐出版信息，保留原编号与早期来源。

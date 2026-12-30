@@ -2,7 +2,7 @@
 
 面向科研 agent 的精选文献综述，覆盖文献检索、假设生成、实验执行、复现和研究可信度。
 
-**收录 54 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-29 · 中文导读**
+**收录 59 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-30 · 中文导读**
 
 | 来源 | 条目数 |
 |---|---:|
@@ -16,10 +16,11 @@
 | Nature Reviews Methods Primers（Primer） | 1 |
 | Science 观点文章 | 1 |
 | ICLR 2026 | 6 |
-| ICML 2026 | 6 |
+| ICML 2026 | 10 |
 | ACL 2026 | 1 |
 | IJCAI 2026 | 1 |
-| Nature Methods（Ai bytes导读） | 1 |
+| Nature Methods（Ai bytes 导读） | 1 |
+| Nature Methods（通信） | 1 |
 | NeurIPS 2026 | 1 |
 | Nature Medicine | 1 |
 | Science 主刊研究 | 1 |
@@ -31,10 +32,10 @@
 | Scientific Reports | 1 |
 | Findings of IJCNLP-AACL | 1 |
 | npj Digital Medicine | 1 |
-| **合计** | **54** |
+| **合计** | **59** |
 
 - 本页：完整中文综述、论文链接、能力边界与阅读顺序。
-- [结构化论文索引](data/papers.json)：54 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
+- [结构化论文索引](data/papers.json)：59 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
 - [维护说明](CONTRIBUTING.md)：收录标准、元数据含义及更新方式。
 - [更新记录](CHANGELOG.md)：快照版本与验证范围。
 
@@ -228,6 +229,18 @@
 [A Probabilistic Framework for LLM-Based Model Discovery](https://proceedings.mlr.press/v306/wahl26a.html)（ICML 2026 主会）。ModelSMC 让语言模型提出和修改多个候选机制模型，再根据它们解释观测数据的能力调整权重。作者报告，在所测科学系统中，候选模型的预测与观测更吻合。不同机制也可能产生相似的观测，仍需独立验证。
 
 本轮按 PMLR 第 306 卷核对全部六条 ICML 书目，核读摘要与论文首页，未独立复现。
+
+### 如何搜索假设和检验发现（2026-12-30 定向增补）
+
+| 论文 | 来源 | 任务与限制 |
+| --- | --- | --- |
+| **[Principle-Evolvable Scientific Discovery via Uncertainty Minimization](https://proceedings.mlr.press/v306/pu26a.html)** | ICML 2026 主会 | PiEvo 让智能体在已有原理下选择值得验证的假设。遇到现有原理难以解释的观测时，它还会扩充原理集合。作者在基准任务中报告找到了质量更高的解，搜索效率也有所改善，新加入的原理仍需独立检验。 |
+| **[FIRE-Bench: Evaluating AI Agents on the Rediscovery of Scientific Insights](https://proceedings.mlr.press/v306/wang26d.html)** | ICML 2026 主会 | FIRE-Bench 只给出已有机器学习研究的问题，让智能体设计并执行实验，再将结论与原研究的发现对照。作者观察到同一任务多次运行的结果差异较大。找回已有发现的能力与提出新发现的能力仍需分别评估。 |
+| **[Towards Diverse Scientific Hypothesis Search with Large Language Models](https://proceedings.mlr.press/v306/wang26gx.html)** | ICML 2026 主会 | EvoDiverse 在不同搜索强度下并行生成候选假设，并允许搜索过程交换候选。作者在分子、方程和算法发现任务中报告，同样的验证预算下，候选质量和多样性都有提高。多样性取决于评价方式，候选仍须逐一验证。 |
+| **[DecAEvolve: Decompose, Adapt, and Evolve for Effective LLM-based Scientific Equation Discovery](https://proceedings.mlr.press/v306/behzadifar26a.html)** | ICML 2026 主会 | DecAEvolve 把候选方程拆成符号项，让模型根据各项反馈调整下一轮方程生成。作者报告在所测科学基准上，搜索效率和方程拟合精度有所改善。观测范围以外的预测和机制解释仍需检验。 |
+| **[ToolUniverse: an open platform for democratizing AI scientists](https://www.nature.com/articles/s41592-026-03412-3)** | Nature Methods 通信 | 这篇通信介绍了一个供科研智能体查找和调用工具的平台。作者用统一的描述记录工具用途、输入和输出，便于比较不同模型在相同工具条件下的表现。工具条目数按目录名称统计，多个条目可能依赖同一服务。文中报告的任务表现还取决于所用模型和工具可用性。 |
+
+ICML 论文按 PMLR 第 306 卷核对书目、摘要和首页。ToolUniverse 按期刊通信归类，核读正文选段与图注。未独立复现实验。
 
 ## 研究趋势与阅读顺序
 
