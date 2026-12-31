@@ -2,7 +2,7 @@
 
 面向科研 agent 的精选文献综述，覆盖文献检索、假设生成、实验执行、复现和研究可信度。
 
-**收录 59 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-30 · 中文导读**
+**收录 61 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-31 · 中文导读**
 
 | 来源 | 条目数 |
 |---|---:|
@@ -16,7 +16,7 @@
 | Nature Reviews Methods Primers（Primer） | 1 |
 | Science 观点文章 | 1 |
 | ICLR 2026 | 6 |
-| ICML 2026 | 10 |
+| ICML 2026 | 12 |
 | ACL 2026 | 1 |
 | IJCAI 2026 | 1 |
 | Nature Methods（Ai bytes 导读） | 1 |
@@ -32,10 +32,10 @@
 | Scientific Reports | 1 |
 | Findings of IJCNLP-AACL | 1 |
 | npj Digital Medicine | 1 |
-| **合计** | **59** |
+| **合计** | **61** |
 
 - 本页：完整中文综述、论文链接、能力边界与阅读顺序。
-- [结构化论文索引](data/papers.json)：59 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
+- [结构化论文索引](data/papers.json)：61 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
 - [维护说明](CONTRIBUTING.md)：收录标准、元数据含义及更新方式。
 - [更新记录](CHANGELOG.md)：快照版本与验证范围。
 
@@ -132,12 +132,12 @@
 
 | 论文 | 会议 | 核心贡献与阅读价值 |
 |---|---|---|
-| **[DeepScientist: Advancing Frontier-Pushing Scientific Findings Progressively](https://iclr.cc/virtual/2026/poster/10008492)** | ICLR 2026 | 以贝叶斯优化和累计研究记忆组织长时间实验搜索。作者报告使用超过 2 万 GPU 小时，在三个 AI 任务上超过比较基线。适合研究**长期运行、经验积累与算力预算**。 |
-| **[SR-Scientist: Scientific Equation Discovery With Agentic AI](https://iclr.cc/virtual/2026/poster/10010150)** | ICLR 2026 | agent 自主分析数据、实现方程、调用评价工具并根据反馈优化，还探索强化学习训练。适合研究**可解释公式发现与工具执行闭环**。 |
-| **[AstaBench: Rigorous Benchmarking of AI Agents with a Scientific Research Suite](https://iclr.cc/virtual/2026/poster/10009971)** | ICLR 2026，Oral | 覆盖 2,400 多个科研问题，强调检索工具、成本和实验条件可控。评估 57 个 agent，表明科研辅助仍存在明显缺口。适合建立**完整系统的评价框架**。 |
-| **[ScienceBoard](https://iclr.cc/virtual/2026/poster/10008621)** | ICLR 2026 | 提供包含专业软件的真实科研工作环境和 169 个任务。论文受测模型总体成功率约 15%，揭示**跨软件、多模态、多步骤执行**的困难。 |
-| **[From Reproduction to Replication: Evaluating Research Agents with Progressive Code Masking](https://iclr.cc/virtual/2026/poster/10007273)** | ICLR 2026 | 提出 AutoExperiment，逐步遮蔽论文代码，测试从运行现成代码到重新实现实验的能力。缺失代码越多，表现下降越快；适合研究**复现能力如何分级测量**。 |
-| **[The Ideation-Execution Gap](https://iclr.cc/virtual/2026/poster/10010564)** | ICLR 2026 | 招募 43 位专家，每人投入超过 100 小时执行随机分配的人类或 LLM 想法。LLM 想法在执行后的评价下降更明显，说明**想法看起来新颖，未必带来更好的研究结果**。 |
+| **[DeepScientist: Advancing Frontier-Pushing Scientific Findings Progressively](https://proceedings.iclr.cc/paper_files/paper/2026/hash/4f64494ecc3442f1c9261baa036378bc-Abstract-Conference.html)** | ICLR 2026 主会 | 以人类设定的问题为起点，系统记录累计发现并用贝叶斯优化分配后续实验。作者在三个 AI 任务中报告了超过对照方法的结果，实验投入了大量算力，能否在资源受限时取得相同表现仍待检验。 |
+| **[SR-Scientist: Scientific Equation Discovery With Agentic AI](https://proceedings.iclr.cc/paper_files/paper/2026/hash/7a9d48d13056b6b6a7f5bce1c3ba8f2d-Abstract-Conference.html)** | ICLR 2026 主会 | 智能体写代码分析数据，提出方程，再根据工具返回的评价修订方程。作者在多个学科的数据集上报告表现改善，也考察了噪声和分布变化。拟合结果仍需结合领域知识解释。 |
+| **[AstaBench: Rigorous Benchmarking of AI Agents with a Scientific Research Suite](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b2ce9568dbb559aefc8c98ca5b5314ce-Abstract-Conference.html)** | ICLR 2026 主会，Oral | AstaBench 提供统一工具和任务接口，让研究者在比较科研智能体时同时考察成本和检索条件。作者发现不同任务的表现差异较大，个别环节的优势难以代表完整科研能力。 |
+| **[ScienceBoard: Evaluating Multimodal Autonomous Agents in Realistic Scientific Workflows](https://proceedings.iclr.cc/paper_files/paper/2026/hash/7a9745f251508a053425a256490b0665-Abstract-Conference.html)** | ICLR 2026 主会 | ScienceBoard 在带有专业软件的工作环境中考察智能体能否完成多步骤科研任务。作者发现，跨界面操作和连续决策仍有困难。结果受所选软件、任务和操作接口限制。 |
+| **[From Reproduction to Replication: Evaluating Research Agents with Progressive Code Masking](https://proceedings.iclr.cc/paper_files/paper/2026/hash/c97be322f9cd2923f8f48620a205f006-Abstract-Conference.html)** | ICLR 2026 主会 | AutoExperiment 逐步隐藏实验代码，让智能体根据论文补写代码并运行。作者报告，缺失部分增加后，复现实验更困难。该设计可区分运行已有代码与独立实现方法的能力。 |
+| **[The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas](https://proceedings.iclr.cc/paper_files/paper/2026/hash/78d84ad7c99601a422301e4bdc4274ce-Abstract-Conference.html)** | ICLR 2026 主会 | 专家随机获派人类或语言模型提出的研究想法，完成实验后再由同行盲评。作者发现，部分指标上的想法排名在实际执行后发生逆转。结论限于所选自然语言处理任务和评审条件。 |
 | **[Towards Execution-Grounded Automated AI Research](https://proceedings.mlr.press/v306/si26b.html)** | ICML 2026 | 作者让智能体实现研究想法并运行训练实验，用实测结果筛选下一轮方案。在所测试的语言模型训练任务中，演化搜索找到可改进基线的方法。结果依赖可运行的实验环境和计算预算。 |
 | **[MARS: Modular Agent with Reflective Search for Automated AI Research](https://proceedings.mlr.press/v306/chen26r.html)** | ICML 2026 | MARS 把机器学习实验拆成模块，结合预算约束下的树搜索和执行后的反思安排试验。作者在 MLE-Bench 上报告了有竞争力的结果，比较时需要对齐执行成本和尝试次数。 |
 | **[SciNet: Evaluating AI Agents in Relation-Aware Scientific Literature Retrieval](https://proceedings.mlr.press/v306/shao26h.html)** | ICML 2026 | SciNet 评估检索智能体能否找到相互印证或冲突的论文，并追踪研究方法的来龙去脉。它把文献关系纳入评价，能否正确判断原始证据仍需另查。 |
@@ -241,6 +241,15 @@
 | **[ToolUniverse: an open platform for democratizing AI scientists](https://www.nature.com/articles/s41592-026-03412-3)** | Nature Methods 通信 | 这篇通信介绍了一个供科研智能体查找和调用工具的平台。作者用统一的描述记录工具用途、输入和输出，便于比较不同模型在相同工具条件下的表现。工具条目数按目录名称统计，多个条目可能依赖同一服务。文中报告的任务表现还取决于所用模型和工具可用性。 |
 
 ICML 论文按 PMLR 第 306 卷核对书目、摘要和首页。ToolUniverse 按期刊通信归类，核读正文选段与图注。未独立复现实验。
+
+### 如何判断智能体能否设计实验和综合文献（2026-12-31 定向增补）
+
+| 论文 | 来源 | 任务与限制 |
+| --- | --- | --- |
+| **[CausalGame: Benchmarking Causal Thinking of LLM Agents in Games](https://proceedings.mlr.press/v306/chen26l.html)** | ICML 2026 主会 | 智能体需要自行决定做什么实验，观察结果后再解释原因。作者在带有隐藏混杂、选择偏差和噪声的互动游戏中发现，模型常难以识别真实机制。游戏中允许的操作和反馈范围限制了结论的外推。 |
+| **[LitReview Arena: Evaluating Literature Review Agents with Battle-style Peer Review Platform](https://proceedings.mlr.press/v306/zhao26e.html)** | ICML 2026 主会 | 研究者将人工和智能体撰写的综述匿名配对，请领域专家分项比较。作者发现，受测系统在综合多篇论文并提出研究方向时仍有困难，模型评委和专家的判断也有分歧。结果取决于所选领域和评价标准。 |
+
+按 PMLR 第 306 卷核对书目、摘要和首页。两项评测分别考察主动获取证据和综合已有证据的能力，未独立复现实验。
 
 ## 研究趋势与阅读顺序
 

@@ -154,16 +154,31 @@
       "year": 2026,
       "venue": "ICLR",
       "publication_type": "conference-paper",
-      "publication_date": null,
-      "venue_note": "ICLR 2026",
-      "url": "https://iclr.cc/virtual/2026/poster/10008492",
+      "publication_date": "2026-04-20",
+      "venue_note": "ICLR 2026 主会",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4f64494ecc3442f1c9261baa036378bc-Abstract-Conference.html",
       "venue_reference_url": "https://iclr.cc/virtual/2026/poster/10008492",
-      "summary_zh": "以贝叶斯优化和累计研究记忆组织长时间实验搜索。作者报告使用超过 2 万 GPU 小时，在三个 AI 任务上超过比较基线。适合研究长期运行、经验积累与算力预算。",
+      "summary_zh": "以人类设定的问题为起点，系统记录累计发现并用贝叶斯优化分配后续实验。作者在三个 AI 任务中报告了超过对照方法的结果，实验投入了大量算力，能否在资源受限时取得相同表现仍待检验。",
       "tags": [
         "long-horizon-search",
         "research-memory"
       ],
-      "metadata_basis": "source_review_2026-09-17"
+      "metadata_basis": "official-iclr-proceedings",
+      "authors": [
+        "Yixuan Weng",
+        "Minjun Zhu",
+        "Qiujie Xie",
+        "QiYao Sun",
+        "Zhen Lin",
+        "Sifan Liu",
+        "Yue Zhang"
+      ],
+      "track": "main",
+      "publication_status": "published",
+      "openreview_id": "cZFgsLq8Gs",
+      "verified_on": "2026-12-31",
+      "verification_note_zh": "核对 ICLR 正式论文集、海报与书目中的发表日期。作者按论文集索引顺序及拼写记录。核读摘要与论文首页。未复现。",
+      "evidence_level": "selected-full-text"
     },
     {
       "id": "sr-scientist",
@@ -172,16 +187,27 @@
       "year": 2026,
       "venue": "ICLR",
       "publication_type": "conference-paper",
-      "publication_date": null,
-      "venue_note": "ICLR 2026",
-      "url": "https://iclr.cc/virtual/2026/poster/10010150",
+      "publication_date": "2026-04-20",
+      "venue_note": "ICLR 2026 主会",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/7a9d48d13056b6b6a7f5bce1c3ba8f2d-Abstract-Conference.html",
       "venue_reference_url": "https://iclr.cc/virtual/2026/poster/10010150",
-      "summary_zh": "agent 自主分析数据、实现方程、调用评价工具并根据反馈优化，还探索强化学习训练。适合研究可解释公式发现与工具执行闭环。",
+      "summary_zh": "智能体写代码分析数据，提出方程，再根据工具返回的评价修订方程。作者在多个学科的数据集上报告表现改善，也考察了噪声和分布变化。拟合结果仍需结合领域知识解释。",
       "tags": [
         "equation-discovery",
         "tool-use"
       ],
-      "metadata_basis": "source_review_2026-09-17"
+      "metadata_basis": "official-iclr-proceedings",
+      "authors": [
+        "Shijie Xia",
+        "Yuhan Sun",
+        "Pengfei Liu"
+      ],
+      "track": "main",
+      "publication_status": "published",
+      "openreview_id": "KBN6oUx5uL",
+      "verified_on": "2026-12-31",
+      "verification_note_zh": "核对 ICLR 正式论文集、海报与书目中的发表日期。作者按论文集索引顺序及拼写记录。核读摘要与论文首页。未复现。",
+      "evidence_level": "selected-full-text"
     },
     {
       "id": "astabench",
@@ -190,33 +216,109 @@
       "year": 2026,
       "venue": "ICLR",
       "publication_type": "conference-paper",
-      "publication_date": null,
-      "venue_note": "ICLR 2026，Oral",
-      "url": "https://iclr.cc/virtual/2026/poster/10009971",
+      "publication_date": "2026-04-20",
+      "venue_note": "ICLR 2026 主会，Oral",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/b2ce9568dbb559aefc8c98ca5b5314ce-Abstract-Conference.html",
       "venue_reference_url": "https://iclr.cc/virtual/2026/poster/10009971",
-      "summary_zh": "覆盖 2,400 多个科研问题，强调检索工具、成本和实验条件可控。评估 57 个 agent，表明科研辅助仍存在明显缺口。适合建立完整系统的评价框架。",
+      "summary_zh": "AstaBench 提供统一工具和任务接口，让研究者在比较科研智能体时同时考察成本和检索条件。作者发现不同任务的表现差异较大，个别环节的优势难以代表完整科研能力。",
       "tags": [
         "evaluation"
       ],
-      "metadata_basis": "source_review_2026-09-17"
+      "metadata_basis": "official-iclr-proceedings",
+      "authors": [
+        "Jonathan Bragg",
+        "Mike D'Arcy",
+        "Nishant Balepur",
+        "Dan Bareket",
+        "Bhavana Dalvi Mishra",
+        "Sergey Feldman",
+        "Dany Haddad",
+        "Jena Hwang",
+        "Peter Jansen",
+        "Varsha Kishore",
+        "Bodhisattwa Prasad Majumder",
+        "Aakanksha Naik",
+        "Sigal Rahamimov",
+        "Kyle Richardson",
+        "Amanpreet Singh",
+        "Harshit Surana",
+        "Aryeh Tiktinsky",
+        "Rosni Vasu",
+        "Guy Wiener",
+        "Chloe Anastasiades",
+        "Stefanus Candra",
+        "Jason Dunkelberger",
+        "Daniel Emery",
+        "Rob Evans",
+        "Malachi Hamada",
+        "Regan Huff",
+        "Rodney Kinney",
+        "Matt Latzke",
+        "Jaron Lochner",
+        "Ruben Lozano-Aguilera",
+        "Ngoc-Uyen Nguyen",
+        "Smita Rao",
+        "Amber Tanaka",
+        "Brooke Vlahos",
+        "Peter Clark",
+        "Doug Downey",
+        "Yoav Goldberg",
+        "Ashish Sabharwal",
+        "Daniel Weld"
+      ],
+      "track": "main",
+      "publication_status": "published",
+      "openreview_id": "M7TNf5J26u",
+      "verified_on": "2026-12-31",
+      "verification_note_zh": "核对 ICLR 正式论文集、海报与书目中的发表日期。作者按论文集索引顺序及拼写记录。核读摘要与论文首页。会议口头报告名单亦可核实。未复现。",
+      "evidence_level": "selected-full-text"
     },
     {
       "id": "scienceboard",
-      "title": "ScienceBoard",
+      "title": "ScienceBoard: Evaluating Multimodal Autonomous Agents in Realistic Scientific Workflows",
       "short_name": "ScienceBoard",
       "year": 2026,
       "venue": "ICLR",
       "publication_type": "conference-paper",
-      "publication_date": null,
-      "venue_note": "ICLR 2026",
-      "url": "https://iclr.cc/virtual/2026/poster/10008621",
+      "publication_date": "2026-04-20",
+      "venue_note": "ICLR 2026 主会",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/7a9745f251508a053425a256490b0665-Abstract-Conference.html",
       "venue_reference_url": "https://iclr.cc/virtual/2026/poster/10008621",
-      "summary_zh": "提供包含专业软件的真实科研工作环境和 169 个任务。论文受测模型总体成功率约 15%，揭示跨软件、多模态、多步骤执行的困难。",
+      "summary_zh": "ScienceBoard 在带有专业软件的工作环境中考察智能体能否完成多步骤科研任务。作者发现，跨界面操作和连续决策仍有困难。结果受所选软件、任务和操作接口限制。",
       "tags": [
         "evaluation",
         "tool-use"
       ],
-      "metadata_basis": "source_review_2026-09-17"
+      "metadata_basis": "official-iclr-proceedings",
+      "authors": [
+        "Qiushi Sun",
+        "Zhoumianze Liu",
+        "Chang Ma",
+        "Zichen Ding",
+        "Fangzhi Xu",
+        "Zhangyue Yin",
+        "Haiteng Zhao",
+        "Zhenyu Wu",
+        "Kanzhi Cheng",
+        "Zhaoyang Liu",
+        "Jianing Wang",
+        "Qintong Li",
+        "Xiangru Tang",
+        "Tianbao Xie",
+        "Xiachong Feng",
+        "Xiang Li",
+        "Ben Kao",
+        "Wenhai Wang",
+        "Biqing Qi",
+        "Lingpeng Kong",
+        "Zhiyong Wu"
+      ],
+      "track": "main",
+      "publication_status": "published",
+      "openreview_id": "bJvwJahJeF",
+      "verified_on": "2026-12-31",
+      "verification_note_zh": "核对 ICLR 正式论文集、海报与书目中的发表日期。作者按论文集索引顺序及拼写记录。内容仅核读正式摘要。未复现。",
+      "evidence_level": "abstract"
     },
     {
       "id": "autoexperiment",
@@ -225,34 +327,57 @@
       "year": 2026,
       "venue": "ICLR",
       "publication_type": "conference-paper",
-      "publication_date": null,
-      "venue_note": "ICLR 2026",
-      "url": "https://iclr.cc/virtual/2026/poster/10007273",
+      "publication_date": "2026-04-20",
+      "venue_note": "ICLR 2026 主会",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/c97be322f9cd2923f8f48620a205f006-Abstract-Conference.html",
       "venue_reference_url": "https://iclr.cc/virtual/2026/poster/10007273",
-      "summary_zh": "提出 AutoExperiment，逐步遮蔽论文代码，测试从运行现成代码到重新实现实验的能力。缺失代码越多，表现下降越快；适合研究复现能力如何分级测量。",
+      "summary_zh": "AutoExperiment 逐步隐藏实验代码，让智能体根据论文补写代码并运行。作者报告，缺失部分增加后，复现实验更困难。该设计可区分运行已有代码与独立实现方法的能力。",
       "tags": [
         "evaluation",
         "replication"
       ],
-      "metadata_basis": "source_review_2026-09-17"
+      "metadata_basis": "official-iclr-proceedings",
+      "authors": [
+        "Gyeongwon J Kim",
+        "Alex Wilf",
+        "Louis-Philippe Morency",
+        "Daniel Fried"
+      ],
+      "track": "main",
+      "publication_status": "published",
+      "openreview_id": "qBcHWGBnIb",
+      "verified_on": "2026-12-31",
+      "verification_note_zh": "核对 ICLR 正式论文集、海报与书目中的发表日期。作者按论文集索引顺序及拼写记录。核读摘要与论文首页。未复现。",
+      "evidence_level": "selected-full-text"
     },
     {
       "id": "ideation-execution-gap",
-      "title": "The Ideation-Execution Gap",
+      "title": "The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas",
       "short_name": "The Ideation-Execution Gap",
       "year": 2026,
       "venue": "ICLR",
       "publication_type": "conference-paper",
-      "publication_date": null,
-      "venue_note": "ICLR 2026",
-      "url": "https://iclr.cc/virtual/2026/poster/10010564",
+      "publication_date": "2026-04-20",
+      "venue_note": "ICLR 2026 主会",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/78d84ad7c99601a422301e4bdc4274ce-Abstract-Conference.html",
       "venue_reference_url": "https://iclr.cc/virtual/2026/poster/10010564",
-      "summary_zh": "招募 43 位专家，每人投入超过 100 小时执行随机分配的人类或 LLM 想法。LLM 想法在执行后的评价下降更明显，说明想法看起来新颖，未必带来更好的研究结果。",
+      "summary_zh": "专家随机获派人类或语言模型提出的研究想法，完成实验后再由同行盲评。作者发现，部分指标上的想法排名在实际执行后发生逆转。结论限于所选自然语言处理任务和评审条件。",
       "tags": [
         "ideation",
         "evaluation"
       ],
-      "metadata_basis": "source_review_2026-09-17"
+      "metadata_basis": "official-iclr-proceedings",
+      "authors": [
+        "Chenglei Si",
+        "Tatsunori Hashimoto",
+        "Diyi Yang"
+      ],
+      "track": "main",
+      "publication_status": "published",
+      "openreview_id": "Fllp8l6Puy",
+      "verified_on": "2026-12-31",
+      "verification_note_zh": "核对 ICLR 正式论文集、海报与书目中的发表日期。作者按论文集索引顺序及拼写记录。核读摘要与论文首页。未复现。",
+      "evidence_level": "selected-full-text"
     },
     {
       "id": "execution-grounded-research",
@@ -1925,6 +2050,78 @@
       "verified_on": "2026-12-30",
       "evidence_level": "selected-full-text",
       "verification_note_zh": "Nature Methods 标注为 Correspondence，已核对作者、上线日期和 DOI。核读正文有关平台范围、计数方式的段落与图 1 说明，未独立核验补充实验或复现结果。"
+    },
+    {
+      "id": "chen-2026-causalgame",
+      "title": "CausalGame: Benchmarking Causal Thinking of LLM Agents in Games",
+      "short_name": "CausalGame",
+      "authors": [
+        "Zhenhao Chen",
+        "Yongqiang Chen",
+        "Chenxi Liu",
+        "Junchi Yu",
+        "Xiangchen Song",
+        "Zijian Li",
+        "Jialin Li",
+        "Philip Torr",
+        "Bo Han",
+        "Kun Zhang"
+      ],
+      "year": 2026,
+      "venue": "ICML",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "publication_date": null,
+      "track": "main",
+      "venue_note": "ICML 2026 主会",
+      "url": "https://proceedings.mlr.press/v306/chen26l.html",
+      "venue_reference_url": "https://proceedings.mlr.press/v306/chen26l.html",
+      "summary_zh": "智能体需要自行决定做什么实验，观察结果后再解释原因。作者在带有隐藏混杂、选择偏差和噪声的互动游戏中发现，模型常难以识别真实机制。游戏中允许的操作和反馈范围限制了结论的外推。",
+      "tags": [
+        "evaluation",
+        "causal-reasoning",
+        "experiment-design"
+      ],
+      "metadata_basis": "official-pmlr-proceedings",
+      "verified_on": "2026-12-31",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "核对 PMLR 306 第 13726–13765 页的书目、摘要和正式论文首页，会议年份已确认，具体上线日留空。未复现。"
+    },
+    {
+      "id": "zhao-2026-litreview-arena",
+      "title": "LitReview Arena: Evaluating Literature Review Agents with Battle-style Peer Review Platform",
+      "short_name": "LitReview Arena",
+      "authors": [
+        "Ruotong Zhao",
+        "Zhiyu Chen",
+        "Xurui Liu",
+        "Haidong Xue",
+        "Dong Liang",
+        "Jigao Fu",
+        "Wu Yanbiao",
+        "Yuanyi Zhen",
+        "Fengli Xu",
+        "Yong Li"
+      ],
+      "year": 2026,
+      "venue": "ICML",
+      "publication_type": "conference-paper",
+      "publication_status": "published",
+      "publication_date": null,
+      "track": "main",
+      "venue_note": "ICML 2026 主会",
+      "url": "https://proceedings.mlr.press/v306/zhao26e.html",
+      "venue_reference_url": "https://proceedings.mlr.press/v306/zhao26e.html",
+      "summary_zh": "研究者将人工和智能体撰写的综述匿名配对，请领域专家分项比较。作者发现，受测系统在综合多篇论文并提出研究方向时仍有困难，模型评委和专家的判断也有分歧。结果取决于所选领域和评价标准。",
+      "tags": [
+        "evaluation",
+        "literature-review",
+        "evidence-synthesis"
+      ],
+      "metadata_basis": "official-pmlr-proceedings",
+      "verified_on": "2026-12-31",
+      "evidence_level": "selected-full-text",
+      "verification_note_zh": "核对 PMLR 306 第 161241–161260 页的书目、摘要和正式论文首页，会议年份已确认，具体上线日留空。未复现。"
     }
   ],
   "incremental_updates": [
@@ -2113,6 +2310,22 @@
         "gao-2026-tooluniverse"
       ],
       "scope_zh": "新增四篇 ICML 主会论文和一篇 Nature Methods 通信，涵盖假设搜索、方程发现、复现评价与工具平台。"
+    },
+    {
+      "checked_on": "2026-12-31",
+      "added_ids": [
+        "chen-2026-causalgame",
+        "zhao-2026-litreview-arena"
+      ],
+      "scope_zh": "新增两项 ICML 科研评测。六篇 ICLR 论文按正式论文集补齐标题、作者和日期，保留原编号与官网入口。",
+      "updated_ids": [
+        "deepscientist",
+        "sr-scientist",
+        "astabench",
+        "scienceboard",
+        "autoexperiment",
+        "ideation-execution-gap"
+      ]
     }
   ]
 }

@@ -1,5 +1,10 @@
 # 更新记录
 
+## 2026-12-31
+
+- 新增 ICML 主会的 CausalGame 与 LitReview Arena，共 61 篇。六篇 ICLR 记录补齐正式论文集信息，保留原编号和会议海报链接。
+- EDITH 七项查询均成功，零命中。按条目标明核读范围，未复现实验。
+
 ## 2026-12-30
 
 - 新增 ICML 主会论文 PiEvo、FIRE-Bench、EvoDiverse 和 DecAEvolve，另收 Nature Methods 通信 ToolUniverse，合计 59 篇。
