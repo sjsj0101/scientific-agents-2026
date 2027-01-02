@@ -284,7 +284,7 @@
       "venue_note": "ICLR 2026 主会",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/7a9745f251508a053425a256490b0665-Abstract-Conference.html",
       "venue_reference_url": "https://iclr.cc/virtual/2026/poster/10008621",
-      "summary_zh": "ScienceBoard 在带有专业软件的工作环境中考察智能体能否完成多步骤科研任务。作者发现，跨界面操作和连续决策仍有困难。结果受所选软件、任务和操作接口限制。",
+      "summary_zh": "ScienceBoard 让智能体操作专业软件，再由脚本读取虚拟机中的结果，判断任务是否完成。作者发现，部分模型能规划步骤，却难以在界面上执行。分开考察规划与操作有助于定位失败原因，结果仍受软件和任务选择限制。",
       "tags": [
         "evaluation",
         "tool-use"
@@ -316,9 +316,9 @@
       "track": "main",
       "publication_status": "published",
       "openreview_id": "bJvwJahJeF",
-      "verified_on": "2026-12-31",
-      "verification_note_zh": "核对 ICLR 正式论文集、海报与书目中的发表日期。作者按论文集索引顺序及拼写记录。内容仅核读正式摘要。未复现。",
-      "evidence_level": "abstract"
+      "verified_on": "2027-01-02",
+      "verification_note_zh": "核对正式论文集及论文首页署名。核读第 4、7 页的任务状态检查和第 10 页的规划与操作分离实验。未复现。",
+      "evidence_level": "selected-full-text"
     },
     {
       "id": "autoexperiment",
@@ -2122,6 +2122,69 @@
       "verified_on": "2026-12-31",
       "evidence_level": "selected-full-text",
       "verification_note_zh": "核对 PMLR 306 第 161241–161260 页的书目、摘要和正式论文首页，会议年份已确认，具体上线日留空。未复现。"
+    },
+    {
+      "id": "moscibench",
+      "title": "Towards Multimodal Data-Driven Scientific Discovery Powered by LLM Agents",
+      "short_name": "MoSciBench",
+      "year": 2026,
+      "venue": "ICLR",
+      "publication_type": "conference-paper",
+      "publication_date": "2026-04-20",
+      "venue_note": "ICLR 2026 主会",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/c5bf5ddafabe070d214d3f9a6c7e2067-Abstract-Conference.html",
+      "venue_reference_url": "https://iclr.cc/virtual/2026/poster/10007776",
+      "summary_zh": "作者把已发表研究改成跨模态假设检验任务，让智能体整合数据、建模和作答。错误分析显示，把不同来源的数据对应起来是常见难点。流程提示在所测任务上有帮助，结果取决于数据组合和所用工具。",
+      "tags": [
+        "evaluation",
+        "multimodal",
+        "data-analysis"
+      ],
+      "metadata_basis": "official-iclr-proceedings",
+      "authors": [
+        "Fan Liu",
+        "Xiaozhao Zeng",
+        "Hao Liu"
+      ],
+      "track": "main",
+      "publication_status": "published",
+      "openreview_id": "kZHSvETWdi",
+      "verified_on": "2027-01-02",
+      "verification_note_zh": "已核对 ICLR 2026 主会论文集和会议海报。核读正式摘要及论文第 2、7–8 页的基准构建与对齐错误分析。未复现。",
+      "evidence_level": "selected-full-text"
+    },
+    {
+      "id": "deeptrace",
+      "title": "DeepTRACE: Auditing Deep Research AI Systems for Tracking Reliability Across Citations and Evidence",
+      "short_name": "DeepTRACE",
+      "year": 2026,
+      "venue": "ICLR",
+      "publication_type": "conference-paper",
+      "publication_date": "2026-04-20",
+      "venue_note": "ICLR 2026 主会",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ad08767706825033b99122332293033d-Abstract-Conference.html",
+      "venue_reference_url": "https://iclr.cc/virtual/2026/poster/10009560",
+      "summary_zh": "作者逐条对照回答、引文和来源，发现即使检索智能体列出较多引文，部分论断仍缺少所列来源的支持。该审计适合检查文献综合的证据链。样本以网络检索任务为主，外推到学术综述需另行验证。",
+      "tags": [
+        "evaluation",
+        "literature-search",
+        "reliability"
+      ],
+      "metadata_basis": "official-iclr-proceedings",
+      "authors": [
+        "Pranav Narayanan Venkit",
+        "Philippe Laban",
+        "Yilun Zhou",
+        "Kung-Hsiang Huang",
+        "Yixin Mao",
+        "Chien-Sheng Wu"
+      ],
+      "track": "main",
+      "publication_status": "published",
+      "openreview_id": "QkaeTea16Y",
+      "verified_on": "2027-01-02",
+      "verification_note_zh": "已核对 ICLR 2026 主会论文集和会议海报。核读正式摘要及论文第 5、7–10 页的证据矩阵、引文指标与系统比较。未复现。",
+      "evidence_level": "selected-full-text"
     }
   ],
   "incremental_updates": [
@@ -2325,6 +2388,17 @@
         "scienceboard",
         "autoexperiment",
         "ideation-execution-gap"
+      ]
+    },
+    {
+      "checked_on": "2027-01-02",
+      "added_ids": [
+        "moscibench",
+        "deeptrace"
+      ],
+      "scope_zh": "新增两项 ICLR 科研智能体评测，核读 ScienceBoard 正式论文的评估流程和实验。",
+      "updated_ids": [
+        "scienceboard"
       ]
     }
   ]

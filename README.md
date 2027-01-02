@@ -2,7 +2,7 @@
 
 面向科研 agent 的精选文献综述，覆盖文献检索、假设生成、实验执行、复现和研究可信度。
 
-**收录 61 篇 · 基础快照 2026-09-17 · 最近定向维护 2026-12-31 · 中文导读**
+**收录 63 篇 · 基础快照 2026-09-17 · 最近定向维护 2027-01-02 · 中文导读**
 
 | 来源 | 条目数 |
 |---|---:|
@@ -15,7 +15,7 @@
 | Nature Communications | 1 |
 | Nature Reviews Methods Primers（Primer） | 1 |
 | Science 观点文章 | 1 |
-| ICLR 2026 | 6 |
+| ICLR 2026 | 8 |
 | ICML 2026 | 12 |
 | ACL 2026 | 1 |
 | IJCAI 2026 | 1 |
@@ -32,10 +32,10 @@
 | Scientific Reports | 1 |
 | Findings of IJCNLP-AACL | 1 |
 | npj Digital Medicine | 1 |
-| **合计** | **61** |
+| **合计** | **63** |
 
 - 本页：完整中文综述、论文链接、能力边界与阅读顺序。
-- [结构化论文索引](data/papers.json)：61 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
+- [结构化论文索引](data/papers.json)：63 条论文元数据，支持按 venue、publication_type 和 tags 筛选。
 - [维护说明](CONTRIBUTING.md)：收录标准、元数据含义及更新方式。
 - [更新记录](CHANGELOG.md)：快照版本与验证范围。
 
@@ -135,7 +135,7 @@
 | **[DeepScientist: Advancing Frontier-Pushing Scientific Findings Progressively](https://proceedings.iclr.cc/paper_files/paper/2026/hash/4f64494ecc3442f1c9261baa036378bc-Abstract-Conference.html)** | ICLR 2026 主会 | 以人类设定的问题为起点，系统记录累计发现并用贝叶斯优化分配后续实验。作者在三个 AI 任务中报告了超过对照方法的结果，实验投入了大量算力，能否在资源受限时取得相同表现仍待检验。 |
 | **[SR-Scientist: Scientific Equation Discovery With Agentic AI](https://proceedings.iclr.cc/paper_files/paper/2026/hash/7a9d48d13056b6b6a7f5bce1c3ba8f2d-Abstract-Conference.html)** | ICLR 2026 主会 | 智能体写代码分析数据，提出方程，再根据工具返回的评价修订方程。作者在多个学科的数据集上报告表现改善，也考察了噪声和分布变化。拟合结果仍需结合领域知识解释。 |
 | **[AstaBench: Rigorous Benchmarking of AI Agents with a Scientific Research Suite](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b2ce9568dbb559aefc8c98ca5b5314ce-Abstract-Conference.html)** | ICLR 2026 主会，Oral | AstaBench 提供统一工具和任务接口，让研究者在比较科研智能体时同时考察成本和检索条件。作者发现不同任务的表现差异较大，个别环节的优势难以代表完整科研能力。 |
-| **[ScienceBoard: Evaluating Multimodal Autonomous Agents in Realistic Scientific Workflows](https://proceedings.iclr.cc/paper_files/paper/2026/hash/7a9745f251508a053425a256490b0665-Abstract-Conference.html)** | ICLR 2026 主会 | ScienceBoard 在带有专业软件的工作环境中考察智能体能否完成多步骤科研任务。作者发现，跨界面操作和连续决策仍有困难。结果受所选软件、任务和操作接口限制。 |
+| **[ScienceBoard: Evaluating Multimodal Autonomous Agents in Realistic Scientific Workflows](https://proceedings.iclr.cc/paper_files/paper/2026/hash/7a9745f251508a053425a256490b0665-Abstract-Conference.html)** | ICLR 2026 主会 | ScienceBoard 让智能体操作专业软件，再由脚本读取虚拟机中的结果，判断任务是否完成。作者发现，部分模型能规划步骤，却难以在界面上执行。分开考察规划与操作有助于定位失败原因，结果仍受软件和任务选择限制。 |
 | **[From Reproduction to Replication: Evaluating Research Agents with Progressive Code Masking](https://proceedings.iclr.cc/paper_files/paper/2026/hash/c97be322f9cd2923f8f48620a205f006-Abstract-Conference.html)** | ICLR 2026 主会 | AutoExperiment 逐步隐藏实验代码，让智能体根据论文补写代码并运行。作者报告，缺失部分增加后，复现实验更困难。该设计可区分运行已有代码与独立实现方法的能力。 |
 | **[The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas](https://proceedings.iclr.cc/paper_files/paper/2026/hash/78d84ad7c99601a422301e4bdc4274ce-Abstract-Conference.html)** | ICLR 2026 主会 | 专家随机获派人类或语言模型提出的研究想法，完成实验后再由同行盲评。作者发现，部分指标上的想法排名在实际执行后发生逆转。结论限于所选自然语言处理任务和评审条件。 |
 | **[Towards Execution-Grounded Automated AI Research](https://proceedings.mlr.press/v306/si26b.html)** | ICML 2026 | 作者让智能体实现研究想法并运行训练实验，用实测结果筛选下一轮方案。在所测试的语言模型训练任务中，演化搜索找到可改进基线的方法。结果依赖可运行的实验环境和计算预算。 |
@@ -250,6 +250,15 @@ ICML 论文按 PMLR 第 306 卷核对书目、摘要和首页。ToolUniverse 按
 | **[LitReview Arena: Evaluating Literature Review Agents with Battle-style Peer Review Platform](https://proceedings.mlr.press/v306/zhao26e.html)** | ICML 2026 主会 | 研究者将人工和智能体撰写的综述匿名配对，请领域专家分项比较。作者发现，受测系统在综合多篇论文并提出研究方向时仍有困难，模型评委和专家的判断也有分歧。结果取决于所选领域和评价标准。 |
 
 按 PMLR 第 306 卷核对书目、摘要和首页。两项评测分别考察主动获取证据和综合已有证据的能力，未独立复现实验。
+
+### 科研智能体能否对齐数据、用引文支持论断（2027-01-02 定向增补）
+
+| 论文 | 来源 | 任务与限制 |
+| --- | --- | --- |
+| **[Towards Multimodal Data-Driven Scientific Discovery Powered by LLM Agents](https://proceedings.iclr.cc/paper_files/paper/2026/hash/c5bf5ddafabe070d214d3f9a6c7e2067-Abstract-Conference.html)** | ICLR 2026 主会 | 作者把已发表研究改成跨模态假设检验任务，让智能体整合数据、建模和作答。错误分析显示，把不同来源的数据对应起来是常见难点。流程提示在所测任务上有帮助，结果取决于数据组合和所用工具。 |
+| **[DeepTRACE: Auditing Deep Research AI Systems for Tracking Reliability Across Citations and Evidence](https://proceedings.iclr.cc/paper_files/paper/2026/hash/ad08767706825033b99122332293033d-Abstract-Conference.html)** | ICLR 2026 主会 | 作者逐条对照回答、引文和来源，发现即使检索智能体列出较多引文，部分论断仍缺少所列来源的支持。该审计适合检查文献综合的证据链。样本以网络检索任务为主，外推到学术综述需另行验证。 |
+
+按 ICLR 主会论文集与海报核对书目，核读两篇论文的摘要、评测设计与部分结果。未独立复现实验。
 
 ## 研究趋势与阅读顺序
 
